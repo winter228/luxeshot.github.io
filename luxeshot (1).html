@@ -1,0 +1,1080 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>luxeshot — CS2 и Roblox</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;500;600;700&display=swap">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#08080a;--s1:#101012;--s2:#17171a;--s3:#1f1f24;--line:#25252b;--line2:#35353d;--text:#f3f3f5;--muted:#8d8d98;--silver:linear-gradient(135deg,#fff 0%,#bdbdc6 45%,#71717c 100%);--ease:cubic-bezier(.22,.9,.28,1);color-scheme:dark}
+:root[data-theme="dark"]{--bg:#08080a}
+html{scroll-behavior:smooth;scroll-padding-top:84px;cursor:url("data:image/png;base64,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") 0 0,auto}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Pixelify Sans",system-ui,"Segoe UI",Roboto,sans-serif;line-height:1.55;overflow-x:hidden;animation:fade .8s both}
+@keyframes fade{from{opacity:0}}
+body::before{content:"";position:fixed;inset:0;z-index:-2;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:56px 56px;opacity:.26;-webkit-mask-image:radial-gradient(ellipse at 50% 0%,#000 5%,transparent 68%);mask-image:radial-gradient(ellipse at 50% 0%,#000 5%,transparent 68%)}
+.spot{position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(560px circle at var(--x,50%) var(--y,18%),rgba(255,255,255,.065),transparent 60%)}
+.bar{position:fixed;top:0;left:0;right:0;height:2px;z-index:60;background:var(--silver);transform:scaleX(0);transform-origin:left}
+a{color:inherit}button{font:inherit}
+#trail{position:fixed;inset:0;width:100vw;height:100vh;z-index:70;pointer-events:none}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;display:flex;align-items:center;gap:16px;padding:12px max(20px,5vw);background:rgba(8,8,10,.6);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom:1px solid transparent;transition:background .4s,border-color .4s,padding .4s var(--ease)}
+header.sc{background:rgba(8,8,10,.86);border-color:var(--line);padding-top:9px;padding-bottom:9px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-weight:800;letter-spacing:.3em;font-size:.9rem;text-transform:uppercase}
+.brand img{width:34px;height:34px;border-radius:10px;border:1px solid var(--line2);object-fit:cover;transition:transform .5s var(--ease)}
+.brand:hover img{transform:rotate(-8deg) scale(1.1)}
+.brand span{background:var(--silver);-webkit-background-clip:text;background-clip:text;color:transparent}
+nav{flex:1;display:flex;align-items:center;gap:4px;margin-left:18px}
+nav>a{color:var(--muted);text-decoration:none;font-size:.88rem;padding:7px 13px;border-radius:9px;transition:color .25s,background .25s}
+nav>a:hover{color:var(--text);background:var(--s2)}nav>a.on{color:var(--text);background:var(--s3)}
+.actions{margin-left:auto;display:flex;align-items:center;gap:8px}
+.chip{font-size:.85rem;color:var(--muted);padding:0 4px;display:inline-flex;align-items:center;gap:6px}.chip b{color:var(--text)}
+.dot{display:inline-grid;place-items:center;min-width:18px;height:18px;padding:0 5px;margin-left:8px;border-radius:9px;background:#0a0a0b;color:#fff;font-size:.72rem;animation:pop .4s var(--ease)}
+@keyframes pop{from{transform:scale(0)}}
+.burger{display:none;margin-left:auto;background:var(--s2);border:1px solid var(--line2);color:var(--text);border-radius:10px;width:40px;height:40px;padding:0;cursor:pointer;transition:background .25s}
+.burger span{display:block;width:18px;height:2px;border-radius:2px;background:currentColor;transition:transform .45s var(--ease),opacity .3s}
+.burger.open span:nth-child(1){transform:translateY(6px) rotate(45deg)}.burger.open span:nth-child(2){opacity:0;transform:scaleX(0)}.burger.open span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.burger:hover{background:var(--s3)}
+main{max-width:1160px;margin:0 auto;padding:0 max(20px,5vw)}
+.hero{position:relative;overflow-x:clip;padding:clamp(70px,15vh,140px) 0 56px;text-align:center}
+.rings{position:absolute;left:50%;top:44%;width:min(760px,130vw);aspect-ratio:1;transform:translate(-50%,-50%);z-index:-1;pointer-events:none;opacity:.55}
+.rings i{position:absolute;inset:0;border-radius:50%;border:1px solid var(--line);animation:spin 40s linear infinite}
+.rings i:nth-child(2){inset:12%;border-style:dashed;animation-duration:60s;animation-direction:reverse}
+.rings i:nth-child(3){inset:26%;border-color:var(--line2);animation-duration:80s}
+.rings i::after{content:"";position:absolute;top:-4px;left:50%;width:8px;height:8px;border-radius:50%;background:#fff;box-shadow:0 0 18px #fff}
+@keyframes spin{to{transform:rotate(360deg)}}
+.pill{display:inline-flex;gap:8px;align-items:center;padding:6px 14px;border:1px solid var(--line2);border-radius:999px;font-size:.76rem;color:var(--muted);letter-spacing:.1em;text-transform:uppercase;background:var(--s1);animation:rise .9s .1s var(--ease) both}
+.pill i{width:6px;height:6px;border-radius:50%;background:#fff;box-shadow:0 0 10px #fff;animation:blink 2s infinite}
+@keyframes blink{50%{opacity:.35}}
+.hero h1{font-size:clamp(3rem,11vw,7.2rem);line-height:1;margin:24px 0 18px;font-weight:700;letter-spacing:.02em;background:linear-gradient(110deg,#6d6d78 10%,#fff 40%,#bdbdc6 60%,#6d6d78 90%);background-size:220% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:rise 1.1s .2s var(--ease) both,sheen 7s 1.3s linear infinite}
+.hero p{max-width:540px;margin:0 auto 32px;color:var(--muted);font-size:1.08rem;animation:rise 1s .35s var(--ease) both}
+.cta{animation:rise 1s .5s var(--ease) both}
+@keyframes rise{from{opacity:0;transform:translateY(26px)}}
+@keyframes sheen{to{background-position:220% center}}
+.btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 28px;border-radius:12px;border:1px solid transparent;font-weight:600;font-size:.95rem;text-decoration:none;cursor:pointer;color:#0a0a0b;background:var(--silver);transition:transform .35s var(--ease),box-shadow .35s,background .25s,opacity .3s}
+.btn::after{content:"";position:absolute;top:0;left:-70%;width:45%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);transition:left .7s var(--ease)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 34px -10px rgba(255,255,255,.4)}.btn:hover::after{left:130%}
+.btn:active{transform:translateY(0) scale(.98)}
+.btn.ghost{background:transparent;color:var(--text);border-color:var(--line2)}.btn.ghost::after{display:none}.btn.ghost:hover{background:var(--s2);box-shadow:none}
+.btn.sm{padding:9px 16px;font-size:.86rem;border-radius:10px}
+.btn.off{opacity:.4;pointer-events:none}
+.games{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:56px;text-align:left;animation:rise 1.1s .65s var(--ease) both}
+.game{display:flex;align-items:center;gap:18px;padding:22px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(180deg,var(--s2),var(--s1));cursor:pointer;text-align:left;color:var(--text);transition:transform .45s var(--ease),border-color .3s}
+.game:hover{transform:translateY(-5px);border-color:var(--line2)}
+.game>svg{width:46px;height:46px;flex:none;stroke:#fff;fill:none;stroke-width:1.5;opacity:.9;transition:transform .6s var(--ease)}.game:hover>svg{transform:rotate(90deg) scale(1.08)}
+.game b{display:block;font-size:1.15rem}.game span{color:var(--muted);font-size:.88rem}
+.game em{margin-left:auto;font-style:normal;color:var(--muted);transition:transform .4s var(--ease),color .3s}.game:hover em{transform:translateX(6px);color:#fff}
+section{padding:60px 0}
+.eyebrow{font-size:.74rem;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+h2{font-size:clamp(1.7rem,4vw,2.5rem);letter-spacing:0;margin:0 0 10px;font-weight:700}
+.sub{color:var(--muted);margin:0 0 28px;max-width:620px}
+.tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:24px}
+.tabs{position:relative;display:inline-flex;padding:5px;gap:4px;border:1px solid var(--line);border-radius:14px;background:var(--s1)}
+.tab{position:relative;z-index:1;padding:9px 22px;border-radius:10px;border:0;background:transparent;color:var(--muted);font-weight:600;cursor:pointer;transition:color .3s}
+.tab:hover{color:var(--text)}.tab.on{color:#fff}
+.ind{position:absolute;z-index:0;top:5px;left:0;height:calc(100% - 10px);width:0;border-radius:10px;background:var(--s3);box-shadow:inset 0 0 0 1px var(--line2);transition:transform .5s var(--ease),width .5s var(--ease)}
+.tabs.plain .tab.on{background:var(--s3);box-shadow:inset 0 0 0 1px var(--line2)}
+.search{flex:1;min-width:180px;position:relative}
+.search input,.sort{width:100%;padding:12px 14px 12px 40px;border-radius:12px;border:1px solid var(--line);background:var(--s1);color:var(--text);font:inherit;outline:none;transition:border-color .25s,box-shadow .25s}
+.search input:focus,.sort:focus{border-color:#8d8d98;box-shadow:0 0 0 4px rgba(255,255,255,.05)}
+.search svg{position:absolute;left:13px;top:50%;transform:translateY(-50%);width:17px;height:17px;stroke:var(--muted);fill:none;stroke-width:2}
+.sort{width:auto;padding-left:14px;cursor:pointer}
+.count{color:var(--muted);font-size:.85rem;margin:-8px 0 16px;min-height:1.2em}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:18px}
+.card{position:relative;overflow:hidden;background:linear-gradient(180deg,var(--s2),var(--s1));border:1px solid var(--line);border-radius:22px;padding:24px;display:flex;flex-direction:column;gap:12px;transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(var(--ly,0px));transition:transform .3s ease-out,border-color .3s;animation:rise .7s var(--ease) backwards}
+.card::before{content:"";position:absolute;inset:0;background:radial-gradient(320px circle at var(--mx,50%) var(--my,0%),rgba(255,255,255,.09),transparent 60%);opacity:0;transition:opacity .3s;pointer-events:none}
+.card:hover{--ly:-6px;border-color:var(--line2)}.card:hover::before{opacity:1}
+.chead{display:flex;align-items:center;gap:12px}
+.pic{width:46px;height:46px;flex:none;border-radius:12px;border:1px solid var(--line2);object-fit:cover}
+.card:hover .pic{transform:rotate(-6deg) scale(1.06)}.pic{transition:transform .5s var(--ease)}
+.tag{align-self:flex-start;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;padding:4px 10px;border-radius:999px;border:1px solid var(--line2);color:var(--muted)}
+.card h3{margin:0;font-size:1.22rem}
+.card .d{color:var(--muted);font-size:.92rem;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chips span{font-size:.76rem;padding:3px 10px;border-radius:8px;background:var(--s3);color:#c8c8d0}
+.status{font-size:.8rem;color:var(--muted)}
+.price{margin-top:auto;font-size:1.55rem;font-weight:700}
+.acts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.ghostcard{border:1px dashed var(--line2);border-radius:22px;padding:24px;min-height:220px;display:flex;flex-direction:column;gap:12px;background:repeating-linear-gradient(135deg,transparent 0 12px,rgba(255,255,255,.015) 12px 24px);animation:rise .7s var(--ease) backwards}
+.ghostcard i{display:block;height:12px;border-radius:6px;background:var(--s3);animation:blink 2.4s infinite}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:6px 0 0}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.step{background:var(--s1);border:1px solid var(--line);border-radius:20px;padding:24px;transition:transform .4s var(--ease),border-color .3s}.step:hover{transform:translateY(-4px);border-color:var(--line2)}
+.step em{display:block;font-style:normal;font-weight:800;font-size:2rem;margin-bottom:6px;background:var(--silver);-webkit-background-clip:text;background-clip:text;color:transparent}
+details{background:var(--s1);border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin-bottom:10px;transition:border-color .3s}
+details[open]{border-color:var(--line2)}
+summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}summary::after{content:"";width:14px;height:14px;flex:none;align-self:center;color:var(--muted);background:linear-gradient(currentColor,currentColor) center/100% 2px no-repeat,linear-gradient(currentColor,currentColor) center/2px 100% no-repeat;transition:transform .35s var(--ease)}details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--muted);margin:12px 0 0}
+dialog{background:var(--s1);color:var(--text);border:1px solid var(--line2);border-radius:22px;padding:0;width:min(520px,calc(100vw - 32px));max-height:88vh;overflow:auto}
+dialog.wide{width:min(880px,calc(100vw - 32px))}
+dialog::backdrop{background:rgba(0,0,0,.7);backdrop-filter:blur(6px)}
+dialog[open]{animation:dIn .45s var(--ease) both}dialog[open]::backdrop{animation:bIn .45s both}
+dialog.closing{animation:dOut .25s ease-in both}dialog.closing::backdrop{animation:bOut .25s both}
+@keyframes dIn{from{opacity:0;transform:translateY(28px) scale(.96)}}
+@keyframes dOut{to{opacity:0;transform:translateY(14px) scale(.98)}}
+@keyframes bIn{from{opacity:0}}@keyframes bOut{to{opacity:0}}
+.dlg{padding:28px;display:grid;gap:14px;position:relative}.dlg h3{margin:0;font-size:1.4rem}.dlg h4{margin:0;font-size:1.02rem}
+.dlg input,.dlg textarea{width:100%;padding:12px 14px;border-radius:12px;border:1px solid var(--line2);background:var(--bg);color:var(--text);font:inherit;outline:none;transition:border-color .25s}
+.dlg input:focus,.dlg textarea:focus{border-color:#8d8d98}.dlg textarea{min-height:110px;resize:vertical}.dlg [hidden]{display:none}
+.dlg ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}.dlg li::before{content:"—";margin-right:10px;color:var(--muted)}
+.x{position:absolute;top:12px;right:14px;background:none;border:0;color:var(--muted);font-size:1.6rem;cursor:pointer;line-height:1;transition:color .2s,transform .4s var(--ease)}.x:hover{color:var(--text);transform:rotate(90deg)}
+.err{min-height:1.2em;font-size:.85rem;color:#ff8a8a}.nt{font-size:.82rem;color:var(--muted)}
+.tk{display:grid;grid-template-columns:260px 1fr;gap:14px;min-height:340px}
+.tlist{display:grid;gap:8px;align-content:start;max-height:440px;overflow:auto}
+.titem{padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--s2);cursor:pointer;text-align:left;color:var(--text);transition:border-color .25s,background .25s,transform .3s var(--ease)}
+.titem:hover{transform:translateX(3px)}.titem.on,.titem:hover{border-color:var(--line2);background:var(--s3)}
+.titem b{display:block;font-size:.92rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.titem small{color:var(--muted)}
+.tpane{border:1px solid var(--line);border-radius:14px;padding:16px;display:grid;gap:10px;align-content:start;background:var(--s2);min-width:0;animation:rise .4s var(--ease) backwards}
+.msgs{display:grid;gap:8px;max-height:280px;overflow:auto;align-content:start}
+.bub{max-width:88%;padding:9px 13px;border-radius:14px 14px 14px 4px;background:var(--s3);font-size:.92rem;white-space:pre-wrap;overflow-wrap:anywhere;animation:rise .35s var(--ease) backwards}
+.bub small{display:block;color:var(--muted);font-size:.7rem;margin-top:3px}
+.bub.me{justify-self:end;background:var(--silver);color:#0a0a0b;border-radius:14px 14px 4px 14px}.bub.me small{color:#3a3a42}
+.chatrow{display:flex;gap:8px}.chatrow input{flex:1;min-width:0}
+.badge{display:inline-block;font-size:.66rem;padding:2px 8px;border-radius:999px;border:1px solid var(--line2);color:var(--muted);margin-left:6px;vertical-align:middle}
+.badge.red{color:#ff9a9a;border-color:#6a3434}.badge.blue{color:#9ac8ff;border-color:#35506a}.badge.grn{color:#8fe3b0;border-color:#2f5a42}
+.alist{display:grid;gap:8px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--s2);font-size:.92rem;animation:rise .35s var(--ease) backwards}
+.rbt{display:flex;gap:6px;flex-wrap:wrap}
+.rbt button,.tact button{background:none;border:1px solid var(--line2);color:var(--muted);border-radius:8px;padding:5px 11px;cursor:pointer;font-size:.8rem;transition:.25s}
+.rbt button:hover,.tact button:hover{color:var(--text);border-color:#8d8d98}.rbt button.warn,.tact button.warn{color:#ff8a8a;border-color:#ff8a8a}
+.tact{display:flex;gap:6px;flex-wrap:wrap}
+#toasts{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));top:auto;right:auto;margin:0;padding:0;border:0;background:none;overflow:visible;transform:translateX(-50%);width:min(420px,92vw);display:flex;flex-direction:column;gap:8px;pointer-events:none;z-index:100}
+.toast{padding:13px 18px;border-radius:14px;background:var(--s3);border:1px solid var(--line2);color:var(--text);font-size:.9rem;box-shadow:0 16px 40px -12px rgba(0,0,0,.8);animation:rise .45s var(--ease)}
+.toast.out{opacity:0;transform:translateY(10px);transition:.3s}
+.ripple{position:fixed;width:14px;height:14px;margin:-7px 0 0 -7px;border:1px solid #fff;border-radius:50%;z-index:70;pointer-events:none;animation:rip .7s ease-out forwards}
+@keyframes rip{to{transform:scale(7);opacity:0}}
+.top{position:fixed;right:max(18px,3vw);bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:15;width:46px;height:46px;border-radius:14px;border:1px solid var(--line2);background:var(--s2);color:var(--text);cursor:pointer;opacity:0;pointer-events:none;transform:translateY(12px);transition:opacity .4s,transform .4s var(--ease),background .25s}
+.top.show{opacity:1;pointer-events:auto;transform:none}.top:hover{background:var(--s3)}
+footer{border-top:1px solid var(--line);padding:30px max(20px,5vw);color:var(--muted);font-size:.85rem;text-align:center;margin-top:30px}
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .9s var(--ease),transform .9s var(--ease)}.reveal.in{opacity:1;transform:none}
+@property --a{syntax:"<angle>";inherits:false;initial-value:0deg}
+.card::after{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;background:conic-gradient(from var(--a),transparent 55%,rgba(255,255,255,.9) 78%,transparent);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:0;transition:opacity .4s;pointer-events:none;animation:rot 4s linear infinite}
+.card:hover::after{opacity:1}
+@keyframes rot{to{--a:360deg}}
+.dlg.st>*{animation:rise .55s var(--ease) backwards}
+.dlg.st>*:nth-child(2){animation-delay:.05s}.dlg.st>*:nth-child(3){animation-delay:.1s}.dlg.st>*:nth-child(4){animation-delay:.15s}.dlg.st>*:nth-child(5){animation-delay:.2s}.dlg.st>*:nth-child(6){animation-delay:.25s}.dlg.st>*:nth-child(n+7){animation-delay:.3s}
+.dlg select{width:100%;padding:12px 14px;border-radius:12px;border:1px solid var(--line2);background:var(--bg);color:var(--text);font:inherit;outline:none;cursor:pointer}
+.amt{width:96px!important;padding:6px 10px!important}
+.kv{display:grid;gap:8px}.kvr{display:flex;justify-content:space-between;gap:10px;padding:10px 14px;border:1px solid var(--line);border-radius:12px;background:var(--s2)}
+.bignum{font-size:2.4rem;font-weight:700;line-height:1.1;background:var(--silver);-webkit-background-clip:text;background-clip:text;color:transparent}
+.deliv{white-space:pre-wrap;overflow-wrap:anywhere;padding:12px 14px;border:1px solid var(--line2);border-radius:12px;background:var(--s2);user-select:all}
+.tabs.plain{flex-wrap:wrap}.form,.two{display:grid;gap:10px}.two{grid-template-columns:1fr 1fr}
+.snd{width:38px;height:38px;padding:0;border-radius:10px;border:1px solid var(--line2);background:transparent;color:var(--text);cursor:pointer;font-size:1rem;transition:background .25s,transform .3s var(--ease)}.snd:hover{background:var(--s2);transform:scale(1.08)}
+.chipb{gap:8px}.pulse{animation:pulse2 .8s var(--ease)}@keyframes pulse2{30%{transform:scale(1.1)}}
+nav>a{display:inline-flex;align-items:center}
+.tgi{width:16px;height:16px;fill:currentColor;margin-right:7px}
+.tgcard{position:relative;overflow:hidden;display:flex;align-items:center;gap:22px;flex-wrap:wrap;padding:28px;border:1px solid var(--line);border-radius:24px;background:linear-gradient(180deg,var(--s2),var(--s1));transition:border-color .3s,transform .45s var(--ease)}
+.tgcard:hover{border-color:var(--line2);transform:translateY(-4px)}
+.tgcard::before{content:"";position:absolute;inset:-40% -10% auto auto;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.08),transparent 65%);pointer-events:none}
+.tgico{flex:none;width:68px;height:68px;border-radius:20px;display:grid;place-items:center;background:var(--silver);color:#0a0a0b;animation:float2 4s ease-in-out infinite}
+.tgico svg{width:34px;height:34px;fill:currentColor;margin-left:-3px}
+@keyframes float2{50%{transform:translateY(-6px) rotate(-4deg)}}
+.tgtxt{flex:1;min-width:160px}.tgtxt h3{margin:0 0 4px;font-size:1.5rem}
+::selection{background:#fff;color:#0a0a0b}
+html{scrollbar-width:thin;scrollbar-color:#35353d transparent}
+:focus-visible{outline:2px solid #fff;outline-offset:3px;border-radius:8px}
+.i{width:1.15em;height:1.15em;flex:none}
+.snd .i{width:19px;height:19px}.top .i{width:20px;height:20px}
+.x{width:34px;height:34px;display:grid;place-items:center;border-radius:10px}.x .i{width:18px;height:18px}.x:hover{background:var(--s2)}
+.game em{display:grid}.game em .i{width:20px;height:20px}
+.fab .i{margin-right:9px}.chip .i,.chipb .i{width:16px;height:16px;color:var(--muted)}
+dialog.xl{width:min(1120px,calc(100vw - 32px))}
+.adm{display:grid;grid-template-columns:200px 1fr;gap:18px;min-height:440px}
+.side{display:grid;gap:6px;align-content:start;position:sticky;top:0}
+.sbtn{display:flex;align-items:center;gap:11px;padding:11px 14px;border-radius:12px;border:1px solid transparent;background:none;color:var(--muted);cursor:pointer;text-align:left;font-weight:500;transition:background .25s,color .25s,border-color .25s,transform .3s var(--ease)}
+.sbtn:hover{background:var(--s2);color:var(--text);transform:translateX(3px)}.sbtn.on{background:var(--s3);color:#fff;border-color:var(--line2)}
+.sbtn .i{width:18px;height:18px}.sbtn .dot{margin-left:auto}
+.mainp{min-width:0;display:grid;gap:14px;align-content:start;animation:rise .45s var(--ease) backwards}
+.mainp h4{margin-top:6px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.stat{padding:16px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(180deg,var(--s2),var(--s1));animation:rise .5s var(--ease) backwards}
+.stat b{display:block;font-size:1.55rem;line-height:1.2;background:var(--silver);-webkit-background-clip:text;background-clip:text;color:transparent}.stat span{color:var(--muted);font-size:.8rem}
+.chart{display:flex;gap:8px;height:170px;padding:14px 12px 10px;border:1px solid var(--line);border-radius:16px;background:var(--s2)}
+.bcol{flex:1;min-width:0;display:flex;flex-direction:column;gap:6px;text-align:center}.bcol small{color:var(--muted);font-size:.7rem}
+.bw{position:relative;flex:1}
+.cbar{position:absolute;left:12%;right:12%;bottom:0;min-height:3px;border-radius:7px 7px 2px 2px;background:var(--silver);transform-origin:bottom;animation:grow .9s var(--ease) backwards}
+@keyframes grow{from{transform:scaleY(0)}}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.dlg .sinput{flex:1;min-width:150px;width:auto}
+.fchips{display:flex;gap:6px;flex-wrap:wrap}
+.fc{padding:7px 13px;border-radius:999px;border:1px solid var(--line2);background:none;color:var(--muted);cursor:pointer;font-size:.8rem;transition:.25s}.fc:hover{color:var(--text)}.fc.on{background:var(--s3);color:#fff}
+.tleft{display:grid;gap:8px;align-content:start;min-width:0}
+.swr{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--s2);cursor:pointer}
+.sw{position:relative;width:44px;height:24px;flex:none}
+.dlg .sw input{position:absolute;inset:0;width:100%;height:100%;margin:0;padding:0;border:0;background:none;opacity:0;cursor:pointer;z-index:1}
+.sw i{position:absolute;inset:0;border-radius:999px;background:var(--s3);border:1px solid var(--line2);transition:background .3s}
+.sw i::after{content:"";position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:var(--muted);transition:transform .35s var(--ease),background .3s}
+.sw input:checked+i{background:#fff}.sw input:checked+i::after{transform:translateX(20px);background:#0a0a0b}
+.ann{text-align:center;font-size:.86rem;padding:10px 18px;background:linear-gradient(90deg,var(--s1),var(--s3),var(--s1));background-size:200% 100%;animation:annm 8s linear infinite;border-bottom:1px solid var(--line);color:var(--text)}
+@keyframes annm{to{background-position:200% 0}}
+@media (max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}.adm{grid-template-columns:1fr}.side{grid-auto-flow:column;overflow-x:auto;position:static;padding-bottom:4px}.sbtn{white-space:nowrap}.sbtn:hover{transform:none}}
+[hidden]{display:none!important}
+.fab{position:fixed;left:max(18px,3vw);bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:15;display:inline-flex;align-items:center;padding:12px 20px;border-radius:14px;border:1px solid var(--line2);background:var(--s2);color:var(--text);cursor:pointer;font-weight:600;transition:background .25s,transform .35s var(--ease);animation:rise .6s var(--ease) backwards}
+.fab:hover{background:var(--s3);transform:translateY(-2px)}
+.fab .dot{background:#fff;color:#0a0a0b}
+.cpanel{position:fixed;left:max(18px,3vw);bottom:calc(78px + env(safe-area-inset-bottom,0px));z-index:16;width:min(360px,calc(100vw - 36px));display:grid;gap:10px;padding:16px;border:1px solid var(--line2);border-radius:20px;background:var(--s1);box-shadow:0 24px 60px -16px rgba(0,0,0,.9);opacity:0;visibility:hidden;transform:translateY(16px) scale(.97);transform-origin:bottom left;transition:opacity .35s,transform .45s var(--ease),visibility .35s}
+.cpanel.open{opacity:1;visibility:visible;transform:none}
+.cpanel header{position:static;display:flex;justify-content:space-between;align-items:center;padding:0;background:none;border:0;backdrop-filter:none}
+.cpanel input{width:100%;padding:11px 13px;border-radius:12px;border:1px solid var(--line2);background:var(--bg);color:var(--text);font:inherit;outline:none}
+.cpanel .msgs{min-height:150px;max-height:260px}
+@media (max-width:760px){.two{grid-template-columns:1fr}.burger{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px}
+ nav{position:absolute;top:100%;left:0;right:0;margin:0;flex-direction:column;align-items:stretch;padding:10px max(20px,5vw) 16px;background:#0a0a0c;border-bottom:1px solid var(--line);opacity:0;visibility:hidden;transform:translateY(-10px);pointer-events:none;transition:opacity .35s,transform .45s var(--ease),visibility .35s}
+ nav.open{opacity:1;visibility:visible;transform:none;pointer-events:auto}nav>a{padding:12px 14px}
+ .actions{margin:8px 0 0;flex-wrap:wrap}.hero{padding-top:56px}.sort{width:100%}.tk{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="bar" id="bar"></div><div class="spot" id="spot"></div><canvas id="trail" aria-hidden="true"></canvas>
+<header id="hd">
+  <a class="brand" href="#top"><img id="logoImg" alt="" width="34" height="34"><span>luxeshot</span></a>
+  <nav id="nav">
+    <a href="#catalog">Каталог</a><a href="#how">Как купить</a><a href="#faq">FAQ</a><a href="#telegram" id="tgTab"><svg class="tgi" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>Telegram</a>
+    <div class="actions" id="actions"></div>
+  </nav>
+  <button class="burger" id="burger" type="button" aria-label="Меню" aria-expanded="false"><span></span><span></span><span></span></button>
+</header>
+<div class="ann" id="ann" hidden><span id="annT"></span></div>
+<main id="top">
+  <div class="hero">
+    <div class="rings"><i></i><i></i><i></i></div>
+    <span class="pill"><i></i>CS2 · Roblox</span>
+    <h1>luxeshot</h1>
+    <p>Каталог софта для Counter-Strike 2 и скриптов для Roblox.</p>
+    <div class="cta"><a class="btn" href="#catalog">Открыть каталог</a></div>
+    <div class="games" id="games"></div>
+  </div>
+  <section id="catalog" class="reveal">
+    <div class="eyebrow">Каталог</div><h2>Выбери игру</h2>
+    <p class="sub">Нажми «/» для быстрого поиска.</p>
+    <div class="tools">
+      <div class="tabs" id="tabs" role="tablist"></div>
+      <label class="search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="q" type="search" placeholder="Поиск по названию и функциям" autocomplete="off"></label>
+      <select class="sort" id="sort" aria-label="Сортировка"><option value="def">По умолчанию</option><option value="name">По названию</option><option value="asc">Цена ↑</option><option value="desc">Цена ↓</option></select>
+    </div>
+    <div class="count" id="count"></div>
+    <div class="grid" id="grid"></div>
+  </section>
+  <section id="how" class="reveal"><div class="eyebrow">Покупка</div><h2>Как купить</h2><div class="steps" id="steps"></div></section>
+  <section id="faq" class="reveal"><div class="eyebrow">Вопросы</div><h2>FAQ</h2><div id="faqList"></div></section>
+  <section id="telegram" class="reveal"><div class="eyebrow">Telegram</div><h2>Мы в Telegram</h2>
+    <div class="tgcard">
+      <div class="tgico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg></div>
+      <div class="tgtxt"><h3>ТГК luxeshot</h3><div class="nt">t.me/luxeshotOrig</div></div>
+      <a class="btn" id="tgGo" href="https://t.me/luxeshotOrig" target="_blank" rel="noopener noreferrer"><svg class="tgi" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>Зайти</a>
+    </div>
+  </section>
+</main>
+<footer id="foot"></footer>
+<button class="top" id="top2" type="button" aria-label="Наверх"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+
+<dialog id="dlg" aria-label="Товар"><div class="dlg st" id="dlgBody"></div></dialog>
+<dialog id="authDlg" aria-label="Вход"><div class="dlg st">
+  <button class="x" id="authX" type="button" aria-label="Закрыть"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <div class="tabs plain" style="justify-self:start"><button class="tab on" id="tLogin" type="button">Вход</button><button class="tab" id="tReg" type="button">Регистрация</button></div>
+  <input id="fUser" placeholder="Ник" autocomplete="username" maxlength="20" spellcheck="false">
+  <input id="fPass" type="password" placeholder="Пароль" autocomplete="current-password" maxlength="128">
+  <input id="fPass2" type="password" placeholder="Повтори пароль" autocomplete="new-password" maxlength="128" hidden>
+  <div class="err" id="authErr" role="alert"></div>
+  <button class="btn" id="authGo" type="button">Войти</button>
+</div></dialog>
+<dialog id="tkDlg" class="wide" aria-label="Тикеты"><div class="dlg" id="tkBody"></div></dialog>
+<dialog id="coDlg" aria-label="Оплата"><div class="dlg st" id="coBody"></div></dialog>
+<dialog id="pfDlg" aria-label="Профиль"><div class="dlg st" id="pfBody"></div></dialog>
+<button class="fab" id="chatFab" type="button" hidden><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-7l-5 4v-4H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/><path d="M8 10h8M8 13h5"/></svg>Онлайн-чат<span class="dot" id="chatDot" hidden>0</span></button>
+<div class="cpanel" id="cp" role="dialog" aria-label="Онлайн-чат">
+  <header><b>Онлайн-чат</b><span class="nt" id="cOnline"></span><button class="x" id="cClose" type="button" aria-label="Закрыть" style="position:static"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
+  <div class="msgs" id="cMsgs"></div>
+  <div class="nt" id="cNote"></div>
+  <div class="chatrow"><input id="cIn" placeholder="Сообщение" maxlength="300" autocomplete="off"><button class="btn sm" id="cSend" type="button"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 3L10 14M21 3l-7 18-4-7-7-4z"/></svg>Отправить</button></div>
+</div>
+<div id="toasts" popover="manual" aria-live="polite"></div>
+
+<script>
+/* ===== КОНФИГ МАГАЗИНА. Пустые поля на сайте не показываются. ===== */
+const SHOP = {
+  steps: [],      // шаги покупки так, как они реально происходят
+  faq: [],        // { q: "Вопрос", a: "Ответ" }
+  footerNote: ""  // реквизиты, условия возврата и т.п.
+};
+/* Товар: { game: "CS2" | "Roblox", name, description, features: [..], price, buyUrl, status, statusDate }
+   status показывай только если реально проверен. buyUrl только https. */
+const PRODUCTS = [
+  { game: "CS2", name: "neverluxeshot", price: "50 ₽" },
+  { game: "Roblox", name: "luxeshot", price: "100 ₽" }
+];
+/* Админ: хранится только соль и хэш пароля (PBKDF2-SHA256), не сам пароль. */
+const ADMIN = { user: "luxeshot", salt: "DijfhwdImBI14c16ClJAWw==", hash: "oO+CKGXLtWACZC+fXHX0g7dEBLZLtMH5A76IIKtOPp4=", iter: 310000 };
+/* ================================================================== */
+
+const $ = s => document.querySelector(s);
+const el = (t, c, txt) => { const e = document.createElement(t); if (c) e.className = c; if (txt != null) e.textContent = txt; return e; };
+const games = ["CS2", "Roblox"], ITER = 310000, RESERVED = ["luxeshot", "admin", "administrator"];
+const ICONS = {
+  CS2: '<circle cx="12" cy="12" r="8"/><path d="M12 2v6M12 16v6M2 12h6M16 12h6"/>',
+  Roblox: '<path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/>'
+};
+const ICONS2 = {grid: `<rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/>`, users: `<circle cx="9" cy="8.5" r="3.2"/><path d="M3 19c.6-3.2 3-5 6-5s5.4 1.8 6 5"/><path d="M16 5.5a3 3 0 0 1 0 6M18 14.2c1.7.6 2.8 2.2 3 4.8"/>`, box: `<path d="M3.5 8L12 4l8.5 4v8L12 20l-8.5-4z"/><path d="M3.5 8L12 12l8.5-4M12 12v8"/>`, receipt: `<path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/>`, tag: `<path d="M3 12V4h8l9 9-8 8z"/><circle cx="7.5" cy="8.5" r="1.2"/>`, cog: `<circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/>`, download: `<path d="M12 4v11M7 11l5 5 5-5M5 20h14"/>`, plus: `<path d="M12 5v14M5 12h14"/>`, volOn: `<path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path d="M15.5 9a4 4 0 0 1 0 6"/><path d="M18 6.5a8 8 0 0 1 0 11"/>`, volOff: `<path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path d="M16 9.5l5 5M21 9.5l-5 5"/>`, up: `<path d="M12 19V5M6 11l6-6 6 6"/>`, right: `<path d="M5 12h14M13 6l6 6-6 6"/>`, close: `<path d="M6 6l12 12M18 6L6 18"/>`, ticket: `<path d="M4 8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2a2 2 0 0 0 0-4z"/><path d="M14 6v12" stroke-dasharray="2 2.5"/>`, user: `<circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/>`, login: `<path d="M14 4h4a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-4"/><path d="M4 12h10M10 8l4 4-4 4"/>`, logout: `<path d="M10 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h4"/><path d="M20 12H10M16 8l4 4-4 4"/>`, chat: `<path d="M5 5h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-7l-5 4v-4H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/><path d="M8 10h8M8 13h5"/>`, send: `<path d="M21 3L10 14M21 3l-7 18-4-7-7-4z"/>`, wallet: `<path d="M4 7a2 2 0 0 1 2-2h11v4"/><path d="M4 7v10a2 2 0 0 0 2 2h13a1 1 0 0 0 1-1V10a1 1 0 0 0-1-1H6a2 2 0 0 1-2-2z"/><circle cx="16" cy="14" r="1.2"/>`, shield: `<path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/>`, bag: `<path d="M5 8h14l-1 12H6z"/><path d="M9 8a3 3 0 0 1 6 0"/>`, info: `<circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8v.01"/>`};
+const ico2 = n => '<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + ICONS2[n] + "</svg>";
+function iconEl(n) { const t = document.createElement("template"); t.innerHTML = ico2(n); return t.content.firstChild; }
+function xBtn() { const b = el("button", "x"); b.append(iconEl("close")); return b; }
+const safeUrl = u => typeof u === "string" && /^https:\/\//i.test(u) ? u : "";
+const priceNum = s => { const m = String(s || "").replace(",", ".").match(/\d+(\.\d+)?/); return m ? parseFloat(m[0]) : Infinity; };
+const fmt = t => new Date(t).toLocaleString("ru-RU", { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" });
+const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+const pid = p => p.id || (p.game + ":" + p.name);
+const balOf = u => Math.max(0, Math.floor(Number(u && u.balance) || 0));
+function priceRub(p) { const m = String(p && p.price || "").replace(/\s/g, "").match(/^(\d+)(?:[.,]\d+)?(?:₽|руб\.?|р\.?)?$/i); return m ? parseInt(m[1], 10) : null; }
+const localProducts = () => { const a = DB.get("lx_products", []); return Array.isArray(a) ? a : []; };
+const hiddenIds = () => { const a = DB.get("lx_hidden", []); return Array.isArray(a) ? a : []; };
+const orders = () => { const o = DB.get("lx_orders", []); return Array.isArray(o) ? o : []; };
+function catalog() { const hid = hiddenIds(), pr = prices(); return PRODUCTS.concat(localProducts()).filter(p => p && games.includes(p.game) && p.name && !hid.includes(pid(p))).map(p => pr[pid(p)] ? Object.assign({}, p, { price: pr[pid(p)] }) : p); }
+
+/* ---------- хранилище (в браузере посетителя) ---------- */
+const DB = {
+  get(k, f) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : f; } catch (e) { return f; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { return false; } }
+};
+const users = () => { const u = DB.get("lx_users", {}); return u && typeof u === "object" && !Array.isArray(u) ? u : {}; };
+const tickets = () => { const t = DB.get("lx_tickets", []); return Array.isArray(t) ? t : []; };
+const rec = n => users()["u:" + String(n).toLowerCase()];
+
+/* ---------- окна, уведомления ---------- */
+function openDlg(d) { d.classList.remove("closing"); if (!d.open) d.showModal(); }
+function closeDlg(d) {
+  if (!d.open || d.classList.contains("closing")) return;
+  d.classList.add("closing"); let done = false;
+  const fin = () => { if (done) return; done = true; d.classList.remove("closing"); d.close(); };
+  d.addEventListener("animationend", e => { if (e.target === d) fin(); });
+  setTimeout(fin, 320);
+}
+document.querySelectorAll("dialog").forEach(d => {
+  d.addEventListener("cancel", e => { e.preventDefault(); closeDlg(d); });
+  d.addEventListener("pointerdown", e => { d._bd = e.target === d; });
+  d.addEventListener("click", e => { if (e.target === d && d._bd) closeDlg(d); });
+});
+function toast(t) {
+  const c = $("#toasts"), n = el("div", "toast", t);
+  c.append(n);
+  try { if (c.hidePopover) { c.hidePopover(); c.showPopover(); } } catch (e) {}
+  setTimeout(() => { n.classList.add("out"); setTimeout(() => n.remove(), 320); }, 3400);
+}
+
+/* ---------- аккаунты ---------- */
+const te = new TextEncoder();
+const toB64 = b => btoa(String.fromCharCode(...new Uint8Array(b)));
+const fromB64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+const safeEq = (a, b) => { if (a.length !== b.length) return false; let d = 0; for (let i = 0; i < a.length; i++) d |= a.charCodeAt(i) ^ b.charCodeAt(i); return d === 0; };
+async function pbkdf2(pw, salt, iter) {
+  const k = await crypto.subtle.importKey("raw", te.encode(pw), "PBKDF2", false, ["deriveBits"]);
+  return toB64(await crypto.subtle.deriveBits({ name: "PBKDF2", hash: "SHA-256", salt, iterations: iter }, k, 256));
+}
+let session = null, mode = "login", busy = false;
+function setSession(user, admin) {
+  session = { user, admin };
+  if (!admin) { try { sessionStorage.setItem("lx_user", user); } catch (e) {} }
+  renderActions();
+}
+function logout() { session = null; try { sessionStorage.removeItem("lx_user"); } catch (e) {} renderActions(); if ($("#tkDlg").open) closeDlg($("#tkDlg")); }
+function validateSession() {
+  if (!session || session.admin) return true;
+  const r = rec(session.user);
+  if (!r || r.banned) { session = null; try { sessionStorage.removeItem("lx_user"); } catch (e) {} renderActions(); return false; }
+  return true;
+}
+function me() { if (!session) return null; if (session.admin) return { admin: true, name: session.user }; return validateSession() ? rec(session.user) : null; }
+
+async function doRegister(u, p, p2) {
+  if (!/^[A-Za-z0-9_]{3,20}$/.test(u)) return "Ник: 3–20 символов, латиница, цифры и _.";
+  if (p.length < 8) return "Пароль: минимум 8 символов.";
+  if (p !== p2) return "Пароли не совпадают.";
+  const key = "u:" + u.toLowerCase(), all = users();
+  if (RESERVED.includes(u.toLowerCase()) || all[key]) return "Этот ник занят.";
+  const salt = crypto.getRandomValues(new Uint8Array(16));
+  all[key] = { name: u, salt: toB64(salt), hash: await pbkdf2(p, salt, ITER), iter: ITER, created: Date.now(), frozen: false, banned: false, balance: 0 };
+  if (!DB.set("lx_users", all)) return "Не удалось сохранить: хранилище браузера недоступно.";
+  setSession(u, false); return "";
+}
+async function doLogin(u, p) {
+  const f = DB.get("lx_fail", { n: 0, until: 0 });
+  if (Date.now() < f.until) return "Слишком много попыток. Подожди " + Math.ceil((f.until - Date.now()) / 1000) + " с.";
+  const isAdm = u.toLowerCase() === ADMIN.user, r = isAdm ? ADMIN : rec(u);
+  const h = await pbkdf2(p, r ? fromB64(r.salt) : new Uint8Array(16), r ? r.iter : ITER);
+  if (r && safeEq(h, r.hash)) {
+    if (!isAdm && r.banned) return "Аккаунт заблокирован.";
+    DB.set("lx_fail", { n: 0, until: 0 }); setSession(isAdm ? ADMIN.user : r.name, isAdm); return "";
+  }
+  const n = f.n + 1; DB.set("lx_fail", { n, until: n >= 5 ? Date.now() + 30000 * 2 ** Math.min(n - 5, 8) : 0 });
+  return "Неверный ник или пароль.";
+}
+function setMode(m) {
+  mode = m; $("#tLogin").classList.toggle("on", m === "login"); $("#tReg").classList.toggle("on", m === "reg");
+  $("#fPass2").hidden = m !== "reg"; $("#authGo").textContent = m === "reg" ? "Создать аккаунт" : "Войти";
+  $("#fPass").autocomplete = m === "reg" ? "new-password" : "current-password"; $("#authErr").textContent = "";
+}
+function openAuth(msg) { setMode("login"); ["#fUser", "#fPass", "#fPass2"].forEach(s => $(s).value = ""); $("#authErr").textContent = msg || ""; openDlg($("#authDlg")); $("#fUser").focus(); }
+async function submitAuth() {
+  if (busy) return; busy = true; const go = $("#authGo"); go.classList.add("off");
+  try {
+    if (!(window.crypto && crypto.subtle)) { $("#authErr").textContent = "Браузер не поддерживает WebCrypto (нужен HTTPS)."; return; }
+    const u = $("#fUser").value.trim(), p = $("#fPass").value;
+    const err = mode === "reg" ? await doRegister(u, p, $("#fPass2").value) : await doLogin(u, p);
+    if (err) $("#authErr").textContent = err; else { closeDlg($("#authDlg")); toast("Добро пожаловать, " + session.user + "!"); }
+  } catch (e) { $("#authErr").textContent = "Ошибка: " + (e && e.message ? e.message : e); }
+  finally { busy = false; go.classList.remove("off"); }
+}
+let shownBal = null;
+function renderActions() {
+  const a = $("#actions"); a.textContent = "";
+  const adm = !!(session && session.admin), r = session && !adm ? rec(session.user) : null;
+  const sb = el("button", "snd"); sb.append(iconEl(soundOn ? "volOn" : "volOff")); sb.dataset.on = String(soundOn); sb.type = "button"; sb.title = "Звук кликов"; sb.setAttribute("aria-label", "Звук кликов");
+  sb.onclick = () => { soundOn = !soundOn; DB.set("lx_snd", soundOn); sb.textContent = ""; sb.append(iconEl(soundOn ? "volOn" : "volOff")); sb.dataset.on = String(soundOn); if (soundOn) clickSound(); };
+  a.append(sb);
+  const t = el("button", "btn sm", adm ? "Тикеты" : "Написать тикет"); t.type = "button"; t.onclick = openTickets; t.prepend(iconEl("ticket"));
+  if (adm) { const n = tickets().filter(x => x.status === "open" && x.msgs.length && x.msgs[x.msgs.length - 1].from === "user").length; if (n) t.append(el("span", "dot", String(n))); }
+  a.append(t);
+  if (!session) { shownBal = null; const l = el("button", "btn ghost sm", "Войти"); l.type = "button"; l.onclick = () => openAuth(); l.prepend(iconEl("login")); a.append(l); return; }
+  const o = el("button", "btn ghost sm", "Выйти"); o.type = "button"; o.onclick = logout; o.prepend(iconEl("logout"));
+  if (adm) { const c = el("span", "chip"); c.append(iconEl("shield"), el("b", "", session.user), el("span", "badge grn", "админ")); a.append(c, o); return; }
+  const c = el("button", "btn ghost sm chipb"); c.type = "button"; c.onclick = openProfile; c.title = "Профиль и баланс";
+  const bal = el("span", "bal"), cur = r ? balOf(r) : 0; c.append(iconEl("user"), el("b", "", session.user), iconEl("wallet"), bal);
+  animNum(bal, shownBal === null ? cur : shownBal, cur); if (shownBal !== null && shownBal !== cur) c.classList.add("pulse"); shownBal = cur;
+  if (r && r.frozen) c.append(el("span", "badge blue", "заморожен"));
+  a.append(c, o);
+}
+
+/* ---------- покупка ---------- */
+
+/* ---------- тикеты ---------- */
+let tkTab = "tickets", tkSel = null, tkNew = false, tkFocus = false;
+function createTicket(subject, text) {
+  const m = me(); if (!m || m.admin) return { err: "Недоступно." };
+  if (subject.length < 3) return { err: "Тема: минимум 3 символа." };
+  if (text.length < 3) return { err: "Сообщение: минимум 3 символа." };
+  const all = tickets(), mine = all.filter(t => t.user.toLowerCase() === session.user.toLowerCase() && t.status === "open");
+  if (mine.length >= 10) return { err: "Слишком много открытых тикетов (максимум 10)." };
+  const now = Date.now(), t = { id: uid(), user: session.user, subject, status: "open", created: now, updated: now, msgs: [{ from: "user", text, t: now }] };
+  all.push(t); if (!DB.set("lx_tickets", all)) return { err: "Хранилище браузера недоступно." };
+  renderActions(); return { id: t.id };
+}
+function addReply(id, text) {
+  text = text.trim(); if (!text) return "Пустое сообщение.";
+  if (text.length > 1000) return "Максимум 1000 символов.";
+  const adm = !!(session && session.admin); if (!adm && !me()) return "Аккаунт недоступен.";
+  const all = tickets(), t = all.find(x => x.id === id); if (!t) return "Тикет не найден.";
+  if (!adm && t.user.toLowerCase() !== session.user.toLowerCase()) return "Нет доступа.";
+  if (t.status !== "open") return "Тикет закрыт.";
+  const now = Date.now(); t.msgs.push({ from: adm ? "admin" : "user", text, t: now }); t.updated = now;
+  if (!DB.set("lx_tickets", all)) return "Хранилище браузера недоступно.";
+  renderActions(); return "";
+}
+function setStatus(id, st) { const all = tickets(), t = all.find(x => x.id === id); if (!t) return; t.status = st; t.updated = Date.now(); DB.set("lx_tickets", all); renderActions(); }
+function delTicket(id) { DB.set("lx_tickets", tickets().filter(x => x.id !== id)); renderActions(); }
+function patchUser(k, patch) { const all = users(); if (all[k]) { Object.assign(all[k], patch); DB.set("lx_users", all); } }
+function delUser(k) { const all = users(), u = all[k]; if (!u) return; delete all[k]; DB.set("lx_users", all); DB.set("lx_tickets", tickets().filter(t => t.user.toLowerCase() !== u.name.toLowerCase())); renderActions(); }
+function confirmBtn(b, fn) {
+  const label = b.textContent; let armed = false, h;
+  b.onclick = () => {
+    if (!armed) { armed = true; b.textContent = "Точно?"; b.classList.add("warn"); h = setTimeout(() => { armed = false; b.textContent = label; b.classList.remove("warn"); }, 3000); return; }
+    clearTimeout(h); fn();
+  };
+}
+function btn(label, fn) { const b = el("button", "", label); b.type = "button"; b.onclick = fn; return b; }
+
+function paneNew(p) {
+  const s = el("input"); s.placeholder = "Тема"; s.maxLength = 80;
+  const m = el("textarea"); m.placeholder = "Опиши вопрос или проблему"; m.maxLength = 1000;
+  const e = el("div", "err"), go = el("button", "btn sm", "Отправить тикет"); go.type = "button"; go.prepend(iconEl("send"));
+  go.onclick = () => { const r = createTicket(s.value.trim(), m.value.trim()); if (r.err) { e.textContent = r.err; return; } tkNew = false; tkSel = r.id; renderTk(); toast("Тикет отправлен."); };
+  p.append(el("h4", "", "Новый тикет"), s, m, e, go);
+}
+function paneThread(p, t, adm) {
+  p.append(el("h4", "", t.subject), el("div", "nt", (adm ? "От: " + t.user + " · " : "") + "создан " + fmt(t.created)));
+  const ms = el("div", "msgs"), own = adm ? "admin" : "user";
+  t.msgs.forEach(m => { const b = el("div", "bub" + (m.from === own ? " me" : ""), m.text); b.append(el("small", "", (m.from === "admin" ? "Админ" : t.user) + " · " + fmt(m.t))); ms.append(b); });
+  p.append(ms);
+  if (t.status === "open") {
+    const row = el("div", "chatrow"), i = el("input"); i.placeholder = "Ответ"; i.maxLength = 1000;
+    const send = el("button", "btn sm", "Отправить"); send.type = "button"; send.prepend(iconEl("send"));
+    const go = () => { const e = addReply(t.id, i.value); if (e) { toast(e); return; } tkFocus = true; renderTk(); };
+    send.onclick = go; i.addEventListener("keydown", e => { if (e.key === "Enter") go(); }); row.append(i, send); p.append(row);
+  } else p.append(el("div", "nt", "Тикет закрыт."));
+  const act = el("div", "tact");
+  if (t.status === "open") act.append(btn("Закрыть тикет", () => { setStatus(t.id, "closed"); renderTk(); }));
+  else if (adm) act.append(btn("Открыть снова", () => { setStatus(t.id, "open"); renderTk(); }));
+  if (adm) { const dl = btn("Удалить", null); confirmBtn(dl, () => { delTicket(t.id); tkSel = null; renderTk(); }); act.append(dl); }
+  p.append(act);
+}
+
+/* ---------- звук клика ---------- */
+let soundOn = DB.get("lx_snd", true) !== false, actx = null;
+function clickSound() {
+  if (!soundOn) return;
+  try {
+    actx = actx || new (window.AudioContext || window.webkitAudioContext)();
+    if (actx.state === "suspended") actx.resume();
+    const t = actx.currentTime, base = 520 * (0.97 + Math.random() * 0.06);
+    const lp = actx.createBiquadFilter(); lp.type = "lowpass"; lp.frequency.value = 2600; lp.connect(actx.destination);
+    [[base, 0.07, "sine", 0.11], [base * 2, 0.018, "triangle", 0.06]].forEach(([f, v, type, len]) => {
+      const o = actx.createOscillator(), g = actx.createGain(); o.type = type;
+      o.frequency.setValueAtTime(f * 1.45, t); o.frequency.exponentialRampToValueAtTime(f, t + 0.05);
+      g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(v, t + 0.004); g.gain.exponentialRampToValueAtTime(0.0001, t + len);
+      o.connect(g); g.connect(lp); o.start(t); o.stop(t + len + 0.02);
+    });
+  } catch (e) {}
+}
+const CLICKABLE = "button,a[href],summary,select,.tab,.titem,.game,label";
+document.addEventListener("pointerdown", e => {
+  if (e.pointerType === "mouse" && e.button !== 0) return;
+  const t = e.target.closest && e.target.closest(CLICKABLE);
+  if (t && !t.classList.contains("off") && !t.disabled) clickSound();
+}, true);
+document.addEventListener("click", e => { if (e.detail === 0) { const t = e.target.closest && e.target.closest("button,a[href],summary"); if (t && !t.classList.contains("off") && !t.disabled) clickSound(); } }, true);
+
+/* ---------- анимация числа, профиль, оплата ---------- */
+function animNum(node, from, to) {
+  if (from === to || matchMedia("(prefers-reduced-motion:reduce)").matches) { node.textContent = to + " ₽"; return; }
+  const t0 = performance.now(), D = 800;
+  (function f(t) { const k = Math.min(1, (t - t0) / D), e = 1 - Math.pow(1 - k, 3); node.textContent = Math.round(from + (to - from) * e) + " ₽"; if (k < 1) requestAnimationFrame(f); })(t0);
+}
+function closeBtn(sel) { const x = xBtn(); x.type = "button"; x.setAttribute("aria-label", "Закрыть"); x.onclick = () => closeDlg($(sel)); return x; }
+function showReceipt(b, o) {
+  b.textContent = ""; b.append(closeBtn("#coDlg"), el("h3", "", "Покупка оформлена"), el("div", "nt", o.name + " · " + o.price + " ₽"));
+  if (o.delivery) b.append(el("h4", "", "Выдача"), el("div", "deliv", o.delivery));
+  if (o.url) { const a = el("a", "btn", "Открыть ссылку"); a.href = o.url; a.target = "_blank"; a.rel = "noopener noreferrer"; b.append(a); }
+  if (!o.delivery && !o.url) b.append(el("div", "nt", "Заказ сохранён в разделе «Мои покупки»."));
+  toast("Покупка оформлена.");
+}
+
+/* ---------- админ: товары и заказы ---------- */
+function addProduct(v) {
+  if (v.name.length < 2) return "Название: минимум 2 символа.";
+  if (!/^\d{1,7}$/.test(v.price) || +v.price < 1 || +v.price > 1000000) return "Цена: целое число от 1 до 1 000 000.";
+  if (v.url && !safeUrl(v.url)) return "Ссылка должна начинаться с https://";
+  if (catalog().some(p => p.game === v.game && p.name.toLowerCase() === v.name.toLowerCase())) return "Такой товар уже есть.";
+  const features = v.features.split("\n").map(x => x.trim()).filter(Boolean).slice(0, 12).map(x => x.slice(0, 60));
+  const list = localProducts(), p = { id: uid(), game: v.game, name: v.name, price: v.price + " ₽", description: v.description, features, delivery: v.delivery, buyUrl: v.url };
+  if (v.status) { p.status = v.status; p.statusDate = new Date().toLocaleDateString("ru-RU"); }
+  list.push(p); return DB.set("lx_products", list) ? "" : "Хранилище браузера недоступно.";
+}
+function afterCatalog() { renderGames(); renderGrid(); renderTk(); }
+
+/* ---------- настройки, журнал, промокоды ---------- */
+function copyText(t) { try { const r = navigator.clipboard && navigator.clipboard.writeText(t); if (r && r.catch) r.catch(() => {}); } catch (e) {} }
+const ALLOW = ["lx_users", "lx_tickets", "lx_orders", "lx_products", "lx_hidden", "lx_promos", "lx_settings", "lx_prices", "lx_log"];
+const PROMO_TYPES = { percent: "Скидка, %", fixed: "Скидка, ₽", bonus: "Бонус на баланс, ₽" };
+let tkF = "all", tkQ = "", accF = "all", accQ = "", ordQ = "";
+const objOf = k => { const o = DB.get(k, {}); return o && typeof o === "object" && !Array.isArray(o) ? o : {}; };
+const settings = () => Object.assign({ announce: "", announceOn: false, shopOpen: true }, objOf("lx_settings"));
+const promos = () => { const a = DB.get("lx_promos", []); return Array.isArray(a) ? a : []; };
+const prices = () => objOf("lx_prices");
+function logAct(text) { const l = DB.get("lx_log", []), a = Array.isArray(l) ? l : []; a.unshift({ t: Date.now(), text }); DB.set("lx_log", a.slice(0, 200)); }
+function renderAnn() { const s = settings(), a = $("#ann"), on = s.announceOn && String(s.announce).trim(); a.hidden = !on; if (on) $("#annT").textContent = String(s.announce); }
+const pendingTickets = () => tickets().filter(t => t.status === "open" && t.msgs.length && t.msgs[t.msgs.length - 1].from === "user").length;
+function countUp(node, to, suf) {
+  suf = suf || "";
+  if (matchMedia("(prefers-reduced-motion:reduce)").matches) { node.textContent = to.toLocaleString("ru-RU") + suf; return; }
+  const t0 = performance.now(), D = 900;
+  (function f(t) { const k = Math.min(1, (t - t0) / D), e = 1 - Math.pow(1 - k, 3); node.textContent = Math.round(to * e).toLocaleString("ru-RU") + suf; if (k < 1) requestAnimationFrame(f); })(t0);
+}
+function sw(label, checked) { const l = el("label", "swr"), i = el("input"), w = el("span", "sw"); i.type = "checkbox"; i.checked = !!checked; w.append(i, el("i")); l.append(el("span", "", label), w); l.input = i; return l; }
+function csvCell(v) { const c = String(v).replace(/"/g, '""'); return '"' + (/^[=+\-@]/.test(c) ? "'" + c : c) + '"'; }
+
+/* промокоды */
+function promoErr(pr, uname) {
+  if (!pr || !pr.active) return "Промокод не найден.";
+  if (pr.expires && Date.now() > pr.expires) return "Срок промокода истёк.";
+  if ((pr.usedBy || []).includes(uname.toLowerCase())) return "Ты уже использовал этот промокод.";
+  if (pr.max && (pr.used || 0) >= pr.max) return "Лимит использований исчерпан.";
+  return "";
+}
+function promoCheck(code, uname, price) {
+  code = String(code || "").trim().toUpperCase(); if (!code) return { err: "Введи промокод." };
+  const pr = promos().find(x => x.code === code), e = promoErr(pr, uname); if (e) return { err: e };
+  if (pr.type === "bonus") return { err: "Это бонусный код: активируй его в профиле." };
+  const d = pr.type === "percent" ? Math.floor(price * pr.value / 100) : Math.min(price, pr.value);
+  return { promo: pr, discount: d, final: Math.max(0, price - d) };
+}
+function redeemBonus(code) {
+  code = String(code || "").trim().toUpperCase(); if (!code) return { err: "Введи промокод." };
+  const m = me(); if (!m || m.admin) return { err: "Недоступно." }; if (m.frozen) return { err: "Аккаунт заморожен." };
+  const prs = promos(), pr = prs.find(x => x.code === code);
+  if (!pr || pr.type !== "bonus") return { err: "Бонусный код не найден." };
+  const e = promoErr(pr, m.name); if (e) return { err: e };
+  const all = users(), u = all["u:" + session.user.toLowerCase()]; if (!u) return { err: "Аккаунт не найден." };
+  u.balance = balOf(u) + pr.value; pr.used = (pr.used || 0) + 1; pr.usedBy = (pr.usedBy || []).concat([u.name.toLowerCase()]);
+  if (!DB.set("lx_users", all)) return { err: "Хранилище браузера недоступно." };
+  if (!DB.set("lx_promos", prs)) { u.balance -= pr.value; DB.set("lx_users", all); return { err: "Не удалось сохранить." }; }
+  renderActions(); return { v: pr.value };
+}
+function addPromo(v) {
+  const code = String(v.code).trim().toUpperCase();
+  if (!/^[A-Z0-9_-]{3,20}$/.test(code)) return "Код: 3–20 символов, A–Z, 0–9, _ и -.";
+  if (promos().some(x => x.code === code)) return "Такой код уже есть.";
+  if (!/^\d{1,7}$/.test(v.value) || +v.value < 1) return "Значение: целое число от 1.";
+  const value = +v.value; if (v.type === "percent" && value > 100) return "Процент: от 1 до 100."; if (value > 1000000) return "Слишком большое значение.";
+  if (!/^\d{1,7}$/.test(v.max || "0")) return "Лимит: целое число, 0 = без лимита.";
+  let expires = 0; if (v.exp) { const t = new Date(v.exp + "T23:59:59").getTime(); if (!Number.isFinite(t) || t < Date.now()) return "Дата окончания уже прошла."; expires = t; }
+  const list = promos(); list.push({ code, type: v.type, value, max: +(v.max || 0), used: 0, usedBy: [], expires, active: true, created: Date.now() });
+  if (!DB.set("lx_promos", list)) return "Хранилище браузера недоступно."; logAct("Создан промокод " + code); return "";
+}
+const promoText = p => (p.type === "percent" ? "−" + p.value + "%" : p.type === "fixed" ? "−" + p.value + " ₽" : "+" + p.value + " ₽ на баланс");
+
+/* покупка и профиль */
+function buy(p) {
+  if ($("#dlg").open) $("#dlg").close();
+  if (!session) { toast("Войди в аккаунт, чтобы купить."); openAuth("Войди или зарегистрируйся, чтобы купить."); return; }
+  const m = me(); if (!m) { toast("Аккаунт недоступен."); openAuth(); return; }
+  if (m.admin) { toast("Админ-аккаунт не покупает товары."); return; }
+  if (m.frozen) { toast("Аккаунт заморожен: покупка недоступна. Напиши тикет."); return; }
+  if (!settings().shopOpen) { toast("Магазин временно закрыт: покупки отключены."); return; }
+  const price = priceRub(p); if (price === null) { toast("У товара не указана цена в рублях."); return; }
+  openCheckout(p, price);
+}
+function openCheckout(p, price) { renderCheckout(p, price, ""); openDlg($("#coDlg")); }
+function renderCheckout(p, price, code) {
+  const b = $("#coBody"), m = me(), bal = balOf(m); b.textContent = "";
+  let res = code ? promoCheck(code, m.name, price) : null; if (res && res.err) { res = null; code = ""; }
+  const final = res ? res.final : price, kv = el("div", "kv"), rows = [["Цена", price + " ₽"]];
+  if (res) rows.push(["Промокод " + res.promo.code, "−" + res.discount + " ₽"], ["К оплате", final + " ₽"]);
+  rows.push(["Твой баланс", bal + " ₽"], ["Останется", Math.max(0, bal - final) + " ₽"]);
+  rows.forEach(([k, v]) => { const r = el("div", "kvr"); r.append(el("span", "nt", k), el("b", "", v)); kv.append(r); });
+  const pi = el("input"); pi.placeholder = "Промокод"; pi.maxLength = 20; pi.value = code || ""; const pb = el("button", "btn ghost sm", "Применить"); pb.type = "button";
+  const row = el("div", "chatrow"); row.append(pi, pb);
+  const err = el("div", "err"), pay = el("button", "btn", "Оплатить балансом"); pay.type = "button"; pay.prepend(iconEl("wallet"));
+  const doApply = () => { const v = pi.value.trim(); if (!v) { renderCheckout(p, price, ""); return; } const r = promoCheck(v, m.name, price); if (r.err) { err.textContent = r.err; return; } renderCheckout(p, price, r.promo.code); };
+  pb.onclick = doApply; pi.addEventListener("keydown", e => { if (e.key === "Enter") doApply(); });
+  if (bal < final) { err.textContent = "Не хватает " + (final - bal) + " ₽. Баланс пополняет администратор: напиши тикет."; pay.classList.add("off"); }
+  let done = false;
+  pay.onclick = () => { if (done) return; const r = payOrder(p, code); if (r.err) { err.textContent = r.err; return; } done = true; showReceipt(b, r.order); };
+  b.append(xBtn(), prodHead(p), el("h3", "", p.name), kv, row, err, pay);
+  b.querySelector(".x").onclick = () => closeDlg($("#coDlg"));
+}
+function payOrder(p, code) {
+  if (!settings().shopOpen) return { err: "Магазин закрыт: покупки отключены." };
+  const m = me(); if (!m || m.admin) return { err: "Недоступно." };
+  if (m.frozen) return { err: "Аккаунт заморожен: покупка недоступна." };
+  const base = priceRub(p); if (base === null) return { err: "У товара не указана цена." };
+  const all = users(), u = all["u:" + session.user.toLowerCase()]; if (!u) return { err: "Аккаунт не найден." };
+  let price = base, discount = 0, prRec = null; const prs = promos();
+  if (code) { const r = promoCheck(code, u.name, base); if (r.err) return { err: r.err }; discount = r.discount; price = r.final; prRec = prs.find(x => x.code === r.promo.code); }
+  const bal = balOf(u); if (bal < price) return { err: "Недостаточно средств." };
+  u.balance = bal - price;
+  if (prRec) { prRec.used = (prRec.used || 0) + 1; prRec.usedBy = (prRec.usedBy || []).concat([u.name.toLowerCase()]); }
+  const ord = { id: uid(), user: u.name, pid: pid(p), name: p.name, game: p.game, price, orig: base, discount, promo: prRec ? prRec.code : "", t: Date.now(), delivery: p.delivery || "", url: safeUrl(p.buyUrl) };
+  const os = orders(); os.push(ord);
+  if (!DB.set("lx_users", all)) return { err: "Хранилище браузера недоступно." };
+  if (!DB.set("lx_orders", os)) { u.balance = bal; DB.set("lx_users", all); return { err: "Не удалось сохранить заказ." }; }
+  if (prRec) DB.set("lx_promos", prs);
+  renderActions(); return { order: ord };
+}
+function openProfile() {
+  const m = me(); if (!m || m.admin) return;
+  const b = $("#pfBody"); b.textContent = "";
+  const bn = el("div", "bignum", "0 ₽"); animNum(bn, 0, balOf(m));
+  const bi = el("input"); bi.placeholder = "Бонусный промокод"; bi.maxLength = 20; const bb = el("button", "btn ghost sm", "Активировать"); bb.type = "button";
+  const brow = el("div", "chatrow"), berr = el("div", "err"); brow.append(bi, bb);
+  const act = () => { const r = redeemBonus(bi.value); if (r.err) { berr.textContent = r.err; return; } toast("Начислено " + r.v + " ₽."); openProfile(); };
+  bb.onclick = act; bi.addEventListener("keydown", e => { if (e.key === "Enter") act(); });
+  b.append(xBtn(), el("h3", "", m.name), el("div", "nt", "Баланс"), bn, el("div", "nt", "Баланс пополняет администратор. Напиши тикет, если нужно пополнение."), brow, berr, el("h4", "", "Мои покупки"));
+  b.querySelector(".x").onclick = () => closeDlg($("#pfDlg"));
+  const os = orders().filter(o => o.user.toLowerCase() === m.name.toLowerCase()).sort((a, c) => c.t - a.t), list = el("div", "alist");
+  if (!os.length) list.append(el("div", "nt", "Покупок пока нет."));
+  os.forEach(o => {
+    const r = el("div", "row"); r.style.flexDirection = "column"; r.style.alignItems = "flex-start";
+    r.append(el("span", "", o.name + " · " + o.price + " ₽" + (o.promo ? " (" + o.promo + ")" : "") + " · " + fmt(o.t)));
+    if (o.delivery) r.append(el("div", "deliv", o.delivery));
+    if (o.url) { const a = el("a", "btn ghost sm", "Открыть ссылку"); a.href = o.url; a.target = "_blank"; a.rel = "noopener noreferrer"; r.append(a); }
+    list.append(r);
+  });
+  b.append(list); openDlg($("#pfDlg"));
+}
+
+/* тикеты */
+function openTickets() {
+  if (!session) { toast("Войди в аккаунт, чтобы написать тикет."); openAuth("Войди, чтобы написать тикет."); return; }
+  if (!me()) { toast("Аккаунт недоступен."); return; }
+  tkTab = session.admin ? "overview" : "tickets"; tkSel = null; tkNew = false; renderTk(); openDlg($("#tkDlg"));
+}
+const ADM_TABS = [["overview", "Обзор", "grid"], ["tickets", "Тикеты", "ticket"], ["accounts", "Аккаунты", "users"], ["products", "Товары", "box"], ["orders", "Заказы", "receipt"], ["promos", "Промокоды", "tag"], ["settings", "Настройки", "cog"]];
+function renderTk() {
+  const d = $("#tkBody"), adm = !!(session && session.admin); d.textContent = ""; $("#tkDlg").classList.toggle("xl", adm);
+  const x = xBtn(); x.setAttribute("aria-label", "Закрыть"); x.onclick = () => closeDlg($("#tkDlg"));
+  d.append(x, el("h3", "", adm ? "Админ-панель" : "Тикеты"));
+  if (adm) {
+    const wrap = el("div", "adm"), side = el("div", "side"), main = el("div", "mainp");
+    ADM_TABS.forEach(([k, l, ic]) => {
+      const b = el("button", "sbtn" + (tkTab === k ? " on" : "")); b.type = "button"; b.append(iconEl(ic), el("span", "", l));
+      if (k === "tickets") { const n = pendingTickets(); if (n) b.append(el("span", "dot", String(n))); }
+      b.onclick = () => { tkTab = k; tkSel = null; tkNew = false; renderTk(); }; side.append(b);
+    });
+    wrap.append(side, main); d.append(wrap);
+    const view = { overview: renderOverview, tickets: m => renderTickets(m, true), accounts: renderAccounts, products: renderProducts, orders: renderOrders, promos: renderPromos, settings: renderSettings }[tkTab] || renderOverview;
+    view(main);
+  } else renderTickets(d, false);
+  if (tkFocus) { tkFocus = false; const i = d.querySelector(".chatrow input"); if (i) i.focus(); }
+}
+function renderTickets(d, adm) {
+  const mine = session.user.toLowerCase(), wrap = el("div", "tk"), left = el("div", "tleft"), list = el("div", "tlist"), pane = el("div", "tpane");
+  const visAll = () => tickets().filter(t => adm || t.user.toLowerCase() === mine).sort((a, b) => b.updated - a.updated);
+  const si = el("input", "sinput"); si.placeholder = "Поиск"; si.maxLength = 60; si.value = tkQ;
+  const chips = el("div", "fchips");
+  [["all", "Все"], ["open", "Открытые"], ["closed", "Закрытые"]].forEach(([k, l]) => { const c = el("button", "fc" + (tkF === k ? " on" : ""), l); c.type = "button"; c.onclick = () => { tkF = k; chips.querySelectorAll(".fc").forEach(z => z.classList.toggle("on", z === c)); draw(); }; chips.append(c); });
+  function draw() {
+    list.textContent = ""; const q = tkQ.trim().toLowerCase();
+    const vis = visAll().filter(t => (tkF === "all" || t.status === tkF) && (!q || (t.subject + " " + t.user).toLowerCase().includes(q)));
+    if (!vis.length) list.append(el("div", "nt", visAll().length ? "Ничего не найдено." : adm ? "Тикетов пока нет." : "У тебя ещё нет тикетов."));
+    vis.forEach(t => {
+      const b = el("button", "titem" + (t.id === tkSel && !tkNew ? " on" : "")); b.type = "button";
+      const s = el("small", "", (adm ? t.user + " · " : "") + fmt(t.updated)); s.append(el("span", "badge " + (t.status === "open" ? "grn" : ""), t.status === "open" ? "открыт" : "закрыт"));
+      b.append(el("b", "", t.subject), s); b.onclick = () => { tkSel = t.id; tkNew = false; tkFocus = true; renderTk(); }; list.append(b);
+    });
+  }
+  si.addEventListener("input", () => { tkQ = si.value; draw(); });
+  if (!adm) { const nb = el("button", "btn sm", "Новый тикет"); nb.type = "button"; nb.prepend(iconEl("plus")); nb.onclick = () => { tkNew = true; tkSel = null; renderTk(); }; left.append(nb); }
+  left.append(si, chips, list); draw();
+  const sel = visAll().find(t => t.id === tkSel);
+  if (tkNew && !adm) paneNew(pane); else if (sel) paneThread(pane, sel, adm); else pane.append(el("div", "nt", adm ? "Выбери тикет слева." : "Выбери тикет или создай новый."));
+  wrap.append(left, pane); d.append(wrap);
+}
+
+/* админ: обзор */
+function renderOverview(d) {
+  const us = users(), os = orders(), tk = tickets(), pr = promos(), now = Date.now();
+  const live = pr.filter(x => x.active && (!x.expires || x.expires > now) && (!x.max || (x.used || 0) < x.max)).length;
+  const stats = [["Аккаунты", Object.keys(us).length, ""], ["Баланс аккаунтов", Object.values(us).reduce((a, u) => a + balOf(u), 0), " ₽"], ["Открытые тикеты", tk.filter(t => t.status === "open").length, ""], ["Заказы", os.length, ""], ["Выручка", os.reduce((a, o) => a + o.price, 0), " ₽"], ["Активные промокоды", live, ""]];
+  const g = el("div", "stats");
+  stats.forEach(([l, v, suf], i) => { const c = el("div", "stat"), b = el("b", "", "0"); c.style.animationDelay = (i * 60) + "ms"; c.append(b, el("span", "", l)); g.append(c); countUp(b, v, suf); });
+  const days = [], sums = [];
+  for (let i = 6; i >= 0; i--) { const a = new Date(); a.setHours(0, 0, 0, 0); a.setDate(a.getDate() - i); const e = new Date(a); e.setDate(e.getDate() + 1); days.push(a); sums.push(os.filter(o => o.t >= a.getTime() && o.t < e.getTime()).reduce((s, o) => s + o.price, 0)); }
+  const mx = Math.max(1, ...sums), chart = el("div", "chart");
+  days.forEach((a, i) => {
+    const col = el("div", "bcol"), w = el("div", "bw"), bar = el("div", "cbar"); bar.style.height = Math.max(3, Math.round(sums[i] / mx * 100)) + "%"; bar.style.animationDelay = (i * 70) + "ms"; bar.title = sums[i] + " ₽";
+    w.append(bar); col.append(w, el("small", "", String(a.getDate()).padStart(2, "0") + "." + String(a.getMonth() + 1).padStart(2, "0"))); chart.append(col);
+  });
+  const lg = DB.get("lx_log", []), list = el("div", "alist"); (Array.isArray(lg) ? lg : []).slice(0, 8).forEach(x => { const r = el("div", "row"); r.append(el("span", "", x.text), el("span", "nt", fmt(x.t))); list.append(r); });
+  if (!list.children.length) list.append(el("div", "nt", "Действий пока нет."));
+  d.append(g, el("h4", "", "Выручка за 7 дней"), chart, el("h4", "", "Последние действия"), list);
+}
+
+/* админ: аккаунты */
+function changeBal(k, v) {
+  if (!Number.isInteger(v) || Math.abs(v) < 1 || Math.abs(v) > 1000000) { toast("Сумма: целое число от 1 до 1 000 000."); return; }
+  const all = users(), u = all[k]; if (!u) return;
+  const nb = balOf(u) + v; if (nb < 0) { toast("Баланс не может быть отрицательным."); return; }
+  if (nb > 100000000) { toast("Слишком большой баланс."); return; }
+  u.balance = nb; if (!DB.set("lx_users", all)) { toast("Хранилище браузера недоступно."); return; }
+  logAct((v > 0 ? "Добавлено " : "Снято ") + Math.abs(v) + " ₽ · " + u.name);
+  toast((v > 0 ? "Добавлено " : "Снято ") + Math.abs(v) + " ₽. Баланс: " + nb + " ₽."); renderActions(); renderTk();
+}
+async function resetPass(k) {
+  const all = users(), u = all[k]; if (!u) return "";
+  const A = "abcdefghjkmnpqrstuvwxyzABCDEFGHJKLMNPQRSTUVWXYZ23456789", pw = [...crypto.getRandomValues(new Uint8Array(12))].map(b => A[b % A.length]).join(""), salt = crypto.getRandomValues(new Uint8Array(16));
+  u.salt = toB64(salt); u.hash = await pbkdf2(pw, salt, ITER); u.iter = ITER;
+  if (!DB.set("lx_users", all)) return ""; logAct("Сброшен пароль · " + u.name); return pw;
+}
+function renderAccounts(d) {
+  const si = el("input", "sinput"); si.placeholder = "Поиск по нику"; si.maxLength = 20; si.value = accQ;
+  const chips = el("div", "fchips"), box = el("div", "alist"), tb = el("div", "toolbar");
+  [["all", "Все"], ["frozen", "Заморожены"], ["banned", "Забанены"]].forEach(([k, l]) => { const c = el("button", "fc" + (accF === k ? " on" : ""), l); c.type = "button"; c.onclick = () => { accF = k; chips.querySelectorAll(".fc").forEach(z => z.classList.toggle("on", z === c)); draw(); }; chips.append(c); });
+  function draw() {
+    box.textContent = ""; const us = users(), q = accQ.trim().toLowerCase(), os = orders();
+    const keys = Object.keys(us).filter(k => { const u = us[k]; return (!q || u.name.toLowerCase().includes(q)) && (accF === "all" || (accF === "frozen" && u.frozen) || (accF === "banned" && u.banned)); }).sort((a, b) => us[b].created - us[a].created);
+    if (!keys.length) box.append(el("div", "nt", "Аккаунтов не найдено."));
+    keys.forEach((k, i) => {
+      const u = us[k], r = el("div", "row"), mine = os.filter(o => o.user.toLowerCase() === u.name.toLowerCase()), spent = mine.reduce((a, o) => a + o.price, 0);
+      const nm = el("span", "", u.name + " · " + fmt(u.created)); r.style.animationDelay = Math.min(i, 10) * 40 + "ms";
+      nm.append(el("span", "badge", balOf(u) + " ₽"), el("span", "badge", "покупок: " + mine.length + " (" + spent + " ₽)"));
+      if (u.frozen) nm.append(el("span", "badge blue", "заморожен")); if (u.banned) nm.append(el("span", "badge red", "забанен"));
+      const bt = el("div", "rbt"), amt = el("input", "amt"); amt.type = "number"; amt.min = "1"; amt.max = "1000000"; amt.step = "1"; amt.placeholder = "₽";
+      const val = () => { const n = parseInt(amt.value, 10); return n >= 1 ? n : NaN; };
+      bt.append(amt, btn("Добавить", () => changeBal(k, val())), btn("Снять", () => changeBal(k, -val())));
+      bt.append(btn(u.frozen ? "Разморозить" : "Заморозить", () => { patchUser(k, { frozen: !u.frozen }); logAct((u.frozen ? "Разморожен " : "Заморожен ") + u.name); toast(u.frozen ? "Аккаунт разморожен." : "Аккаунт заморожен."); renderActions(); renderTk(); }));
+      bt.append(btn(u.banned ? "Разбанить" : "Забанить", () => { patchUser(k, { banned: !u.banned }); logAct((u.banned ? "Разбанен " : "Забанен ") + u.name); toast(u.banned ? "Аккаунт разбанен." : "Аккаунт забанен."); renderTk(); }));
+      const rp = btn("Сброс пароля", null); confirmBtn(rp, async () => { const pw = await resetPass(k); if (!pw) { toast("Не удалось сбросить пароль."); return; } const out = el("div", "deliv", "Новый пароль: " + pw); out.style.flexBasis = "100%"; r.append(out); toast("Пароль сброшен. Передай его пользователю."); }); bt.append(rp);
+      const dl = btn("Удалить", null); confirmBtn(dl, () => { delUser(k); logAct("Удалён аккаунт " + u.name); renderTk(); }); bt.append(dl);
+      r.append(nm, bt); box.append(r);
+    });
+  }
+  si.addEventListener("input", () => { accQ = si.value; draw(); });
+  tb.append(si, chips); d.append(tb, el("p", "nt", "Замороженный аккаунт не может покупать, забаненный не может войти. Баланс меняется только здесь."), box); draw();
+}
+
+/* админ: товары */
+function renderProducts(d) {
+  const mk = (tag, ph, max) => { const e = el(tag); if (ph) e.placeholder = ph; if (max) e.maxLength = max; return e; };
+  const g = el("select"); games.forEach(x => { const o = el("option", "", x); o.value = x; g.append(o); });
+  const name = mk("input", "Название", 60), price = mk("input", "Цена, ₽ (целое число)", 7), url = mk("input", "Ссылка после покупки (https://…), необязательно", 300), status = mk("input", "Статус (только если реально проверен)", 80);
+  const desc = mk("textarea", "Описание", 400), feat = mk("textarea", "Функции, по одной на строку", 800), deliv = mk("textarea", "Выдача после покупки (ключ, инструкция), необязательно", 500);
+  price.inputMode = "numeric"; const e = el("div", "err"), add = el("button", "btn sm", "Добавить товар"); add.type = "button"; add.prepend(iconEl("plus"));
+  add.onclick = () => { const nm = name.value.trim(), r = addProduct({ game: g.value, name: nm, price: price.value.trim(), description: desc.value.trim(), features: feat.value, delivery: deliv.value.trim(), url: url.value.trim(), status: status.value.trim() }); if (r) { e.textContent = r; return; } logAct("Добавлен товар " + nm); toast("Товар добавлен."); afterCatalog(); };
+  const r2 = el("div", "two"), r3 = el("div", "two"), f = el("div", "form"); r2.append(g, name); r3.append(price, url); f.append(r2, r3, status, desc, feat, deliv, e, add);
+  const hid = hiddenIds(), pr = prices(), box = el("div", "alist");
+  PRODUCTS.concat(localProducts()).filter(p => p && games.includes(p.game) && p.name).forEach(p => {
+    const id = pid(p), builtin = PRODUCTS.includes(p), isHid = hid.includes(id), r = el("div", "row"), nm = el("span", "", p.game + " · " + p.name + " · " + (pr[id] || p.price || "без цены"));
+    nm.append(el("span", "badge", builtin ? "в коде" : "добавлен")); if (isHid) nm.append(el("span", "badge red", "скрыт"));
+    const bt = el("div", "rbt"), pin = el("input", "amt"); pin.type = "number"; pin.min = "1"; pin.max = "1000000"; pin.placeholder = "₽";
+    bt.append(pin, btn("Цена", () => { const v = pin.value.trim(); if (!/^\d{1,7}$/.test(v) || +v < 1 || +v > 1000000) { toast("Цена: целое число от 1 до 1 000 000."); return; } const m = prices(); m[id] = v + " ₽"; DB.set("lx_prices", m); logAct("Цена " + p.name + ": " + v + " ₽"); toast("Цена обновлена."); afterCatalog(); }));
+    if (builtin && isHid) bt.append(btn("Вернуть", () => { DB.set("lx_hidden", hid.filter(x => x !== id)); logAct("Возвращён товар " + p.name); afterCatalog(); }));
+    else { const dl = btn(builtin ? "Убрать" : "Удалить", null); confirmBtn(dl, () => { if (builtin) DB.set("lx_hidden", hid.concat([id])); else DB.set("lx_products", localProducts().filter(x => x.id !== p.id)); logAct("Убран товар " + p.name); toast("Товар убран."); afterCatalog(); }); bt.append(dl); }
+    r.append(nm, bt); box.append(r);
+  });
+  const out = el("textarea"); out.readOnly = true; out.hidden = true;
+  const ex = btn("Экспорт JSON", () => { out.value = JSON.stringify(catalog(), null, 2); out.hidden = false; out.select(); copyText(out.value); });
+  ex.className = "btn ghost sm"; ex.prepend(iconEl("download"));
+  d.append(el("p", "nt", "Товары админа хранятся только в этом браузере. Чтобы их увидели все посетители, нажми «Экспорт JSON» и пришли мне, я внесу их в PRODUCTS."), f, el("h4", "", "Все товары"), box, ex, out);
+}
+
+/* админ: заказы */
+function renderOrders(d) {
+  const si = el("input", "sinput"); si.placeholder = "Поиск: ник или товар"; si.maxLength = 40; si.value = ordQ;
+  const sum = el("div", "nt"), box = el("div", "alist"), out = el("textarea"), tb = el("div", "toolbar"); out.readOnly = true; out.hidden = true;
+  const rows = () => { const q = ordQ.trim().toLowerCase(); return orders().sort((a, b) => b.t - a.t).filter(o => !q || (o.user + " " + o.name + " " + o.game).toLowerCase().includes(q)); };
+  const ex = btn("Экспорт CSV", () => { const l = ["Дата;Ник;Игра;Товар;Сумма;Промокод"].concat(rows().map(o => [new Date(o.t).toLocaleString("ru-RU"), o.user, o.game, o.name, o.price, o.promo || ""].map(csvCell).join(";"))); out.value = l.join("\n"); out.hidden = false; out.select(); copyText(out.value); });
+  ex.className = "btn ghost sm"; ex.prepend(iconEl("download"));
+  function draw() {
+    box.textContent = ""; const rs = rows(); sum.textContent = "Заказов: " + rs.length + " · Сумма: " + rs.reduce((a, o) => a + o.price, 0).toLocaleString("ru-RU") + " ₽";
+    if (!rs.length) box.append(el("div", "nt", "Заказов нет."));
+    rs.forEach((o, i) => { const r = el("div", "row"); r.style.animationDelay = Math.min(i, 10) * 30 + "ms"; r.append(el("span", "", o.user + " · " + o.game + " · " + o.name + " · " + o.price + " ₽" + (o.promo ? " (" + o.promo + ")" : "") + " · " + fmt(o.t))); box.append(r); });
+  }
+  si.addEventListener("input", () => { ordQ = si.value; draw(); });
+  tb.append(si, ex); d.append(tb, sum, box, out); draw();
+}
+
+/* админ: промокоды */
+function renderPromos(d) {
+  const mk = (ph, max, type) => { const e = el("input"); e.placeholder = ph; if (max) e.maxLength = max; if (type) e.type = type; return e; };
+  const code = mk("Код (A–Z, 0–9, _ -)", 20), val = mk("Значение", 7), mxu = mk("Лимит использований (0 = без лимита)", 7), exp = mk("", 0, "date");
+  const ty = el("select"); Object.entries(PROMO_TYPES).forEach(([k, l]) => { const o = el("option", "", l); o.value = k; ty.append(o); });
+  const gen = btn("Сгенерировать", () => { const A = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789"; code.value = [...crypto.getRandomValues(new Uint8Array(8))].map(b => A[b % A.length]).join(""); }); gen.className = "btn ghost sm";
+  const e = el("div", "err"), add = el("button", "btn sm", "Создать промокод"); add.type = "button"; add.prepend(iconEl("plus"));
+  add.onclick = () => { const r = addPromo({ code: code.value, type: ty.value, value: val.value.trim(), max: mxu.value.trim(), exp: exp.value }); if (r) { e.textContent = r; return; } toast("Промокод создан."); renderTk(); };
+  const a1 = el("div", "two"), a2 = el("div", "two"), a3 = el("div", "two"), f = el("div", "form");
+  a1.append(code, gen); a2.append(ty, val); a3.append(mxu, exp);
+  f.append(a1, a2, a3, el("div", "nt", "Дата в последнем поле: до какого дня действует код (необязательно)."), e, add);
+  const box = el("div", "alist"), list = promos().slice().sort((a, b) => b.created - a.created), now = Date.now();
+  if (!list.length) box.append(el("div", "nt", "Промокодов пока нет."));
+  list.forEach((p, i) => {
+    const r = el("div", "row"), nm = el("span", "", p.code + " · " + promoText(p) + " · " + (p.used || 0) + "/" + (p.max || "∞")); r.style.animationDelay = Math.min(i, 10) * 40 + "ms";
+    nm.append(el("span", "badge", PROMO_TYPES[p.type] || p.type)); if (p.expires) nm.append(el("span", "badge" + (p.expires < now ? " red" : ""), "до " + new Date(p.expires).toLocaleDateString("ru-RU"))); if (!p.active) nm.append(el("span", "badge red", "выключен"));
+    const bt = el("div", "rbt");
+    bt.append(btn(p.active ? "Выключить" : "Включить", () => { const all = promos(), q = all.find(x => x.code === p.code); if (q) { q.active = !q.active; DB.set("lx_promos", all); logAct((q.active ? "Включён " : "Выключен ") + "промокод " + p.code); } renderTk(); }));
+    const dl = btn("Удалить", null); confirmBtn(dl, () => { DB.set("lx_promos", promos().filter(x => x.code !== p.code)); logAct("Удалён промокод " + p.code); renderTk(); }); bt.append(dl);
+    r.append(nm, bt); box.append(r);
+  });
+  d.append(el("p", "nt", "Скидочные коды вводятся при оплате, бонусные активируются в профиле. Один код можно использовать один раз на аккаунт."), f, el("h4", "", "Все промокоды"), box);
+}
+
+/* админ: настройки */
+function renderSettings(d) {
+  const s = settings(), ann = el("textarea"); ann.placeholder = "Текст объявления над сайтом"; ann.maxLength = 200; ann.value = s.announce;
+  const sOn = sw("Показывать объявление", s.announceOn), sShop = sw("Магазин открыт (покупки включены)", s.shopOpen);
+  const save = el("button", "btn sm", "Сохранить"); save.type = "button";
+  save.onclick = () => { DB.set("lx_settings", { announce: ann.value.trim(), announceOn: sOn.input.checked, shopOpen: sShop.input.checked }); logAct("Изменены настройки"); renderAnn(); toast("Сохранено."); };
+  const out = el("textarea"); out.readOnly = true; out.hidden = true;
+  const ex = btn("Экспорт данных", () => { const o = {}; ALLOW.forEach(k => { const v = DB.get(k, null); if (v !== null) o[k] = v; }); out.value = JSON.stringify(o); out.hidden = false; out.select(); copyText(out.value); });
+  ex.className = "btn ghost sm"; ex.prepend(iconEl("download"));
+  const inp = el("textarea"); inp.placeholder = "Вставь JSON резервной копии"; const im = btn("Импорт", null); im.className = "btn ghost sm";
+  confirmBtn(im, () => {
+    let o; try { o = JSON.parse(inp.value); } catch (x) { toast("Неверный JSON."); return; }
+    if (!o || typeof o !== "object" || Array.isArray(o)) { toast("Неверный формат."); return; }
+    let n = 0; for (const k of ALLOW) { if (!(k in o)) continue; const v = o[k], isObj = ["lx_users", "lx_prices", "lx_settings"].includes(k); if (isObj ? !(v && typeof v === "object" && !Array.isArray(v)) : !Array.isArray(v)) continue; if (DB.set(k, v)) n++; }
+    logAct("Импорт данных: разделов " + n); toast("Импортировано разделов: " + n + "."); validateSession(); renderAnn(); renderActions(); afterCatalog();
+  });
+  d.append(el("h4", "", "Объявление и магазин"), ann, sOn, sShop, save, el("h4", "", "Резервная копия"), el("p", "nt", "В копии лежат аккаунты с хэшами паролей, тикеты, заказы и настройки. Храни её в безопасном месте."), ex, out, inp, im);
+}
+
+/* ---------- каталог ---------- */
+
+let current = "CS2", query = "", sortBy = "def";
+function moveInd(instant) {
+  const t = $("#tabs"), on = t.querySelector(".tab.on"), i = t.querySelector(".ind"); if (!on || !i) return;
+  if (instant) i.style.transition = "none";
+  i.style.width = on.offsetWidth + "px"; i.style.transform = "translateX(" + on.offsetLeft + "px)";
+  if (instant) { i.offsetWidth; i.style.transition = ""; }
+}
+function selectGame(g) {
+  current = g;
+  document.querySelectorAll("#tabs .tab").forEach(b => { const on = b.dataset.g === g; b.classList.toggle("on", on); b.setAttribute("aria-selected", String(on)); });
+  moveInd(); renderGrid();
+}
+function buildTabs() {
+  const t = $("#tabs"); t.textContent = ""; t.append(el("span", "ind"));
+  games.forEach(g => { const b = el("button", "tab" + (g === current ? " on" : ""), g); b.type = "button"; b.dataset.g = g; b.setAttribute("role", "tab"); b.setAttribute("aria-selected", String(g === current)); b.onclick = () => selectGame(g); t.append(b); });
+  moveInd(true);
+}
+function renderGames() {
+  const g = $("#games"); g.textContent = "";
+  const cat = catalog();
+  games.forEach(name => {
+    const n = cat.filter(p => p.game === name).length, b = el("button", "game"); b.type = "button";
+    b.innerHTML = '<svg viewBox="0 0 24 24">' + ICONS[name] + "</svg>";
+    const t = el("div"); t.append(el("b", "", name), el("span", "", n ? "Товаров: " + n : "Пока пусто")); const em = el("em"); em.append(iconEl("right")); b.append(t, em);
+    b.onclick = () => { selectGame(name); $("#catalog").scrollIntoView(); };
+    g.append(b);
+  });
+}
+function prodHead(p) {
+  const h = el("div", "chead");
+  if (ico && ico.href) { const i = el("img", "pic"); i.alt = ""; i.width = 46; i.height = 46; i.src = ico.href; h.append(i); }
+  h.append(el("span", "tag", p.game)); return h;
+}
+function openProduct(p) {
+  const b = $("#dlgBody"); b.textContent = "";
+  const x = xBtn(); x.type = "button"; x.setAttribute("aria-label", "Закрыть"); x.onclick = () => closeDlg($("#dlg"));
+  b.append(x, prodHead(p), el("h3", "", p.name));
+  if (p.description) b.append(el("div", "", p.description));
+  if (Array.isArray(p.features) && p.features.length) { const u = el("ul"); p.features.forEach(f => u.append(el("li", "", f))); b.append(u); }
+  if (p.status) b.append(el("div", "status", "Статус: " + p.status + (p.statusDate ? " · проверено " + p.statusDate : "")));
+  if (p.price) b.append(el("div", "price", p.price));
+  const by = el("button", "btn" + (priceRub(p) !== null ? "" : " off"), "Купить"); by.type = "button"; by.onclick = () => buy(p); by.prepend(iconEl("bag"));
+  b.append(by); openDlg($("#dlg"));
+}
+function renderGrid() {
+  const g = $("#grid"); g.textContent = "";
+  const q = query.trim().toLowerCase();
+  const list = catalog().filter(p => p.game === current && (!q || [p.name, p.description, ...(p.features || [])].join(" ").toLowerCase().includes(q)));
+  if (sortBy === "name") list.sort((a, b) => a.name.localeCompare(b.name, "ru"));
+  if (sortBy === "asc") list.sort((a, b) => priceNum(a.price) - priceNum(b.price));
+  if (sortBy === "desc") list.sort((a, b) => (isFinite(priceNum(b.price)) ? priceNum(b.price) : -1) - (isFinite(priceNum(a.price)) ? priceNum(a.price) : -1));
+  $("#count").textContent = list.length ? "Найдено: " + list.length : "";
+  if (!list.length) {
+    for (let i = 0; i < 3; i++) { const c = el("div", "ghostcard"); c.style.animationDelay = (i * 90) + "ms"; ["40%", "75%", "55%"].forEach(w => { const l = el("i"); l.style.width = w; c.append(l); }); g.append(c); }
+    g.append(el("div", "empty", q ? "По запросу ничего не найдено." : "В разделе " + current + " пока нет товаров.")); return;
+  }
+  list.forEach((p, i) => {
+    const c = el("div", "card"); c.style.animationDelay = (i * 70) + "ms";
+    c.append(prodHead(p), el("h3", "", p.name));
+    if (p.description) c.append(el("div", "d", p.description));
+    if (Array.isArray(p.features) && p.features.length) { const ch = el("div", "chips"); p.features.slice(0, 4).forEach(f => ch.append(el("span", "", f))); c.append(ch); }
+    if (p.status) c.append(el("div", "status", "Статус: " + p.status + (p.statusDate ? " · проверено " + p.statusDate : "")));
+    if (p.price) c.append(el("div", "price", p.price));
+    const acts = el("div", "acts"), more = el("button", "btn ghost sm", "Подробнее"); more.type = "button"; more.onclick = () => openProduct(p); more.prepend(iconEl("info"));
+    const by = el("button", "btn sm" + (priceRub(p) !== null ? "" : " off"), "Купить"); by.type = "button"; by.onclick = () => buy(p); by.prepend(iconEl("bag"));
+    acts.append(more, by); c.append(acts);
+    c.addEventListener("pointermove", e => {
+      const r = c.getBoundingClientRect(), px = (e.clientX - r.left) / r.width, py = (e.clientY - r.top) / r.height;
+      c.style.setProperty("--mx", (e.clientX - r.left) + "px"); c.style.setProperty("--my", (e.clientY - r.top) + "px");
+      if (e.pointerType === "mouse") { c.style.setProperty("--rx", ((0.5 - py) * 6).toFixed(2) + "deg"); c.style.setProperty("--ry", ((px - 0.5) * 8).toFixed(2) + "deg"); }
+    });
+    c.addEventListener("pointerleave", () => { c.style.setProperty("--rx", "0deg"); c.style.setProperty("--ry", "0deg"); });
+    g.append(c);
+  });
+}
+function drop(id) { const s = $("#" + id); if (s) s.remove(); const n = document.querySelector('nav a[href="#' + id + '"]'); if (n) n.remove(); }
+function renderSteps() { if (!SHOP.steps.length) return drop("how"); SHOP.steps.forEach((s, i) => { const d = el("div", "step"); d.append(el("em", "", String(i + 1).padStart(2, "0")), el("div", "", s)); $("#steps").append(d); }); }
+function renderFaq() { if (!SHOP.faq.length) return drop("faq"); SHOP.faq.forEach(f => { const d = el("details"); d.append(el("summary", "", f.q), el("p", "", f.a)); $("#faqList").append(d); }); }
+
+/* ---------- запуск ---------- */
+const ico = document.querySelector('link[rel="icon"]'); if (ico) $("#logoImg").src = ico.href;
+try { const su = sessionStorage.getItem("lx_user"); if (su) { const r = rec(su); if (r && !r.banned) session = { user: r.name, admin: false }; } } catch (e) {}
+renderGames(); buildTabs(); renderGrid(); renderSteps(); renderFaq(); renderActions(); renderAnn();
+$("#foot").textContent = SHOP.footerNote || ("© " + new Date().getFullYear() + " luxeshot");
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => moveInd(true));
+addEventListener("resize", () => moveInd(true));
+
+$("#q").addEventListener("input", e => { query = e.target.value; renderGrid(); });
+$("#sort").addEventListener("change", e => { sortBy = e.target.value; renderGrid(); });
+addEventListener("keydown", e => { if (e.key === "/" && !/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName) && !document.querySelector("dialog[open]")) { e.preventDefault(); $("#catalog").scrollIntoView(); $("#q").focus(); } });
+$("#authX").onclick = () => closeDlg($("#authDlg"));
+$("#tLogin").onclick = () => setMode("login"); $("#tReg").onclick = () => setMode("reg"); $("#authGo").onclick = submitAuth;
+["#fUser", "#fPass", "#fPass2"].forEach(s => $(s).addEventListener("keydown", e => { if (e.key === "Enter") submitAuth(); }));
+addEventListener("storage", () => { validateSession(); renderActions(); renderAnn(); renderGames(); renderGrid(); if ($("#tkDlg").open && session) renderTk(); });
+
+const nav = $("#nav"), burger = $("#burger");
+function setNav(o) { nav.classList.toggle("open", o); burger.setAttribute("aria-expanded", String(o)); burger.classList.toggle("open", o); }
+burger.onclick = () => setNav(!nav.classList.contains("open"));
+nav.addEventListener("click", e => { if (e.target.closest("a")) setNav(false); });
+$("#top2").onclick = () => scrollTo({ top: 0 });
+let tick = false;
+addEventListener("scroll", () => { if (tick) return; tick = true; requestAnimationFrame(() => {
+  const h = document.documentElement.scrollHeight - innerHeight;
+  $("#bar").style.transform = "scaleX(" + (h > 0 ? Math.min(1, scrollY / h) : 0) + ")";
+  $("#top2").classList.toggle("show", scrollY > 600); $("#hd").classList.toggle("sc", scrollY > 20); tick = false; }); }, { passive: true });
+addEventListener("pointermove", e => { const s = $("#spot"); s.style.setProperty("--x", e.clientX + "px"); s.style.setProperty("--y", e.clientY + "px"); }, { passive: true });
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { threshold: .08 });
+document.querySelectorAll(".reveal").forEach(n => io.observe(n));
+const links = [...document.querySelectorAll('nav>a[href^="#"]')].filter(a => a.getAttribute("href").length > 1);
+const spy = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach(a => a.classList.toggle("on", a.getAttribute("href") === "#" + e.target.id)); }), { rootMargin: "-45% 0px -50% 0px" });
+document.querySelectorAll("section[id]").forEach(s => spy.observe(s));
+
+/* Онлайн-чат: работает только там, где платформа даёт доступ к room (вошедшие в claude.ai). Для остальных кнопка не появляется. */
+(async function () {
+  let room = null;
+  try { room = window.claude && window.claude.use ? await window.claude.use("room") : null; } catch (e) { room = null; }
+  if (!room) return;
+  const CTRL = /[\u0000-\u001f\u007f-\u009f\u200b-\u200f\u2028-\u202e\u2060-\u206f\ufeff]/g;
+  const fab = $("#chatFab"), cp = $("#cp"), msgs = $("#cMsgs"), inp = $("#cIn"), sendBtn = $("#cSend"), dot = $("#chatDot");
+  let isOpen = false, unread = 0, lastSend = 0, ok = false;
+  function setOpen(o) { isOpen = o; cp.classList.toggle("open", o); if (o) { unread = 0; dot.hidden = true; inp.focus(); msgs.scrollTop = msgs.scrollHeight; } }
+  const stop = () => { fab.hidden = true; setOpen(false); };
+  fab.onclick = () => setOpen(!isOpen); $("#cClose").onclick = () => setOpen(false);
+  cp.addEventListener("keydown", e => { if (e.key === "Escape") setOpen(false); });
+  function bubble(name, text, mine) {
+    const b = el("div", "bub" + (mine ? " me" : ""), text); b.append(el("small", "", name)); msgs.append(b);
+    while (msgs.children.length > 100) msgs.firstChild.remove();
+    msgs.scrollTop = msgs.scrollHeight;
+  }
+  room.onConnection(c => { ok = c; if (c) fab.hidden = false; sendBtn.classList.toggle("off", !c); $("#cNote").textContent = c ? "" : "Нет связи с чатом…"; }, stop);
+  room.onPeers(ch => { $("#cOnline").textContent = "Онлайн: " + ch.peers.filter(p => p.kind === "viewer").length; }, stop);
+  room.on("chat", m => {
+    const d = m.data; if (!d || typeof d.t !== "string" || typeof d.n !== "string") return;
+    const t = d.t.replace(CTRL, "").trim().slice(0, 300), n = d.n.replace(CTRL, "").trim().slice(0, 20) || "Гость";
+    if (!t) return;
+    const mine = !!(m.isMe && m.sameTab); bubble(n + (m.guest ? " (гость)" : ""), t, mine);
+    if (!isOpen && !mine) { unread++; dot.hidden = false; dot.textContent = String(Math.min(unread, 99)); }
+  }, stop);
+  async function go() {
+    const t = inp.value.replace(CTRL, "").trim(); if (!t || !ok) return;
+    if (Date.now() - lastSend < 1000) { toast("Не так быстро."); return; }
+    lastSend = Date.now(); inp.value = "";
+    try { await room.emit("chat", { n: session ? session.user : "Гость", t: t.slice(0, 300) }); }
+    catch (e) { toast(e && e.code === "not_permitted" ? "Писать в чат могут участники с правом Contributor и выше." : "Сообщение не отправлено."); }
+  }
+  sendBtn.onclick = go; inp.addEventListener("keydown", e => { if (e.key === "Enter") go(); });
+})();
+
+/* Курсор: тонкий белый шлейф, искры и волна по клику. Только для мыши. */
+(function () {
+  if (matchMedia("(prefers-reduced-motion:reduce)").matches || !matchMedia("(hover:hover) and (pointer:fine)").matches) { $("#trail").remove(); return; }
+  const cv = $("#trail"), cx = cv.getContext("2d"), LIFE = 560, pts = [], sp = [];
+  let W, H, run = false, lx = null, ly = null;
+  function fit() { const d = Math.min(devicePixelRatio || 1, 2); W = innerWidth; H = innerHeight; cv.width = W * d; cv.height = H * d; cx.setTransform(d, 0, 0, d, 0, 0); }
+  fit(); addEventListener("resize", fit);
+  function frame(now) {
+    cx.clearRect(0, 0, W, H);
+    while (pts.length && now - pts[0].t > LIFE) pts.shift();
+    cx.lineCap = "round"; cx.lineJoin = "round"; cx.shadowColor = "#fff";
+    for (let i = 1; i < pts.length; i++) {
+      const a = pts[i - 1], b = pts[i], k = Math.max(0, 1 - (now - b.t) / LIFE);
+      cx.beginPath(); cx.moveTo(a.x, a.y); cx.lineTo(b.x, b.y);
+      cx.lineWidth = 0.6 + 1.2 * k; cx.strokeStyle = "rgba(255,255,255," + (k * 0.9).toFixed(3) + ")"; cx.shadowBlur = 5 * k; cx.stroke();
+    }
+    cx.shadowBlur = 8;
+    for (let i = sp.length - 1; i >= 0; i--) {
+      const s = sp[i]; s.l -= 0.022; if (s.l <= 0) { sp.splice(i, 1); continue; }
+      s.x += s.vx; s.y += s.vy; s.vy += 0.03;
+      cx.fillStyle = "rgba(255,255,255," + s.l.toFixed(3) + ")"; cx.beginPath(); cx.arc(s.x, s.y, s.r * s.l, 0, 6.2832); cx.fill();
+    }
+    if (pts.length || sp.length) requestAnimationFrame(frame); else run = false;
+  }
+  addEventListener("pointermove", e => {
+    if (e.pointerType !== "mouse") return;
+    pts.push({ x: e.clientX, y: e.clientY, t: performance.now() }); if (pts.length > 80) pts.shift();
+    if (lx !== null && Math.hypot(e.clientX - lx, e.clientY - ly) > 7 && sp.length < 60) for (let i = 0; i < 2; i++) sp.push({ x: e.clientX, y: e.clientY, vx: (Math.random() - 0.5) * 1.6, vy: (Math.random() - 0.7) * 1.4, r: 1 + Math.random() * 2.2, l: 1 });
+    lx = e.clientX; ly = e.clientY;
+    if (!run) { run = true; requestAnimationFrame(frame); }
+  }, { passive: true });
+  addEventListener("pointerdown", e => {
+    if (e.pointerType !== "mouse") return;
+    const r = document.createElement("div"); r.className = "ripple"; r.style.left = e.clientX + "px"; r.style.top = e.clientY + "px";
+    r.addEventListener("animationend", () => r.remove()); document.body.append(r);
+  });
+  document.documentElement.addEventListener("mouseleave", () => { lx = null; });
+})();
+</script>
+</body>
+</html>
